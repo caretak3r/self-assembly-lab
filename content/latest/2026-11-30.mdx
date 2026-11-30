@@ -1,0 +1,112 @@
+# Digest — 2026-11-30
+
+*Curated America/New_York (ET). Verified via the arXiv API (submissions 2026-11-23 to 2026-11-27), the arXiv new listings for Monday 2026-11-30 (cond-mat.soft, cs.RO, physics.bio-ph, nlin.AO, cs.MA), arXiv abstract and HTML pages, Crossref (published window 2026-11-25 to 2026-11-30), and ScienceDaily (nothing on-topic this week).*  
+*Focus: items since the 2026-11-24 digest, covering the Thanksgiving-week submissions (2026-11-24 to 2026-11-27). Items covered earlier are not repeated. All three highlights are arXiv preprints, read at abstract level plus figure captions and selected sections.*
+
+<Callout type="warning">
+Frame these as **frontier progress**, not finished technology. Applications remain mostly simulation, tabletop hardware, or lab-scale experiments.
+</Callout>
+
+## At a glance
+
+```mermaid
+flowchart LR
+  A[Self-organization today] --> B[Active colloids]
+  B --> B2[Self-propelled bead pairs gather into dense lanes that flow along their own length]
+  A --> C[Swarm construction]
+  C --> C2[Beaver-like agents that only follow water dig canal networks on a real landscape]
+  A --> D[Colloidal gels]
+  D --> D2[A see-through droplet gel shows which sticky clusters carry the most stress]
+```
+
+*Diagram: original illustration of this digest's key ideas (not from the papers).*
+
+## Highlights
+
+### 1. Polar Streams through Active Condensation in Flocks
+- **Authors:** Lauritz Hahn, Xinyu Dou, Ziqi Zhou, Jie Zhang, Marin Bukov, Ricard Alert
+- **Date / venue:** arXiv preprint, submitted 2026-11-24 (cond-mat.soft)
+- **Link:** https://arxiv.org/abs/2611.33007
+- **Tidbits:**
+  - Two famous behaviours of self-propelled particles usually fight each other: **flocking** (everyone lines up and moves together, like birds) and **motility-induced phase separation** (fast movers jam into dense clumps even with no stickiness). Earlier experiments found that jamming tends to destroy a flock's shared direction.
+  - Here, 3-micrometre silica beads half-coated with metal sit between two conductive glass slides; an alternating voltage (10 V, 30 kHz) makes them pair up into "dimers" that swim. The dimers flock, and then gather into **polar streams**: dense lanes up to about 1 mm long and 100 micrometres wide whose particles move *along* the lane, unlike the well-known "bands" that move sideways across their length. Inside streams, dimers often line up in single-file chains tens of dimers long, and they move faster than in the thinner flock around them.
+  - Simulations of a matching particle model and a coarse-grained theory point to a mechanism the authors call **active nematic condensation**: denser regions become more aligned, and that extra alignment drives a flux of more particles into the dense region, which is a feedback that standard flocking equations (Toner-Tu) leave out.
+- **Why a beginner should care:** Flocking and clumping can cooperate, not just compete, and a dense lane can actually help traffic flow. The authors suggest links to ant trails, herds, and migrating cells, but that is speculation for now.
+- **Caveat:** One experimental system plus simulations and theory; streams last minutes, and the biological links are not tested. arXiv nonexclusive license, so the sketch below is our own drawing.
+
+<PubImg
+  src="/images/latest/2026-11-30-polar-stream-sketch.svg"
+  alt="Two panels of scattered dark-and-light dot pairs on a grey background. Left, titled Band: a tall blue vertical stripe packed with pairs and a red arrow pointing right, across the stripe. Right, titled Polar stream: a long blue horizontal lane packed with pairs and a red arrow pointing right, along the lane."
+  caption="Sketch drawn for this digest of the difference the paper measures: in a band, the dense stripe travels across its own long axis; in a polar stream, particles travel along the lane's long axis. Dot positions are random and illustrative, not data."
+  credit="Original illustration by Self-Assembly Lab; concept from Hahn, Dou, Zhou, Zhang, Bukov and Alert, arXiv:2611.33007"
+  width={720}
+  height={330}
+/>
+
+### 2. Multi-Agent Coordination Through Stigmergy for Canal Network Formation on Real Terrain
+- **Authors:** Jordan Kennedy, Federico Oliva, Amir Degani, Karen-Lee Bar Sinai, Nare Karapetyan
+- **Date / venue:** arXiv preprint, submitted 2026-11-24 (cs.MA)
+- **Link:** https://arxiv.org/abs/2611.32966
+- **Tidbits:**
+  - Beavers dig canal networks that reshape whole valleys, without a plan or a foreman. The question here: can simple digging agents that only sense nearby wetness, with **no memory, no communication, and no map**, produce canal-like networks on a real landscape?
+  - The simulation runs on a 1-metre-resolution elevation map of a site in northwest Montana (about 862 m by 1167 m). Each simulated year, wet areas shrink toward the main drainage paths; agents step toward wet cells and every visit deepens the ground a little. At year end the terrain is re-carved and the water recalculated, so dug channels drain more water, stay wet longer, and attract agents again. That loop of "change the environment, then react to it" is called **stigmergy**.
+  - Across 110 ten-year runs, realistic canal shapes appeared only when the wet area shrank quickly (forcing agents onto a few routes) and the number of agents was moderate. Too few agents left broken channels; too many over-dug the valley. Shape scores were more sensitive to how fast the wetness receded than to agent count.
+- **Why a beginner should care:** It shows large structures emerging from local rules plus a shared, changing environment, and points toward future earth-moving or restoration robots that build without a blueprint.
+- **Caveat:** A single-site simulation with simplified water (a wetness cue, not real flow or sediment); "agents" are not modelled beavers, and no robots were built. arXiv nonexclusive license, so the sketch below is our own drawing.
+
+<PubImg
+  src="/images/latest/2026-11-30-beaver-canal-sketch.svg"
+  alt="Left: a green map with a thick red stream along the bottom and several blue branching canals running uphill, with small brown dots marking digging agents at canal tips. Right: a four-box loop with arrows: water collects in low ground, agents follow wet cells, each visit digs a little, ground lowers and stays wet longer, then back to the start."
+  caption="Sketch drawn for this digest of the paper's feedback loop: agents chase water, digging deepens channels, and deeper channels hold water that attracts agents again. Canal shapes are invented for the sketch, not results from the paper's Montana map."
+  credit="Original illustration by Self-Assembly Lab; concept from Kennedy, Oliva, Degani, Bar Sinai and Karapetyan, arXiv:2611.32966"
+  width={720}
+  height={330}
+/>
+
+### 3. A model colloidal gel former for the measurement of inter-particle forces
+- **Authors:** Rui Cheng, Kristian Thijssen, Abraham Mauleon Amieva, Tanniemola B. Liverpool, Malcolm A. Faers, Robert L. Jack, C. Patrick Royall
+- **Date / venue:** arXiv preprint, submitted 2026-11-24 (cond-mat.soft), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2611.33091
+- **Tidbits:**
+  - A colloidal **gel** forms when tiny particles stick together into a space-spanning network of "arms", the structure behind many foods, cosmetics, inks and cements. Scientists can track where each particle is, but measuring the **forces** between them has been much harder.
+  - The team uses about 3-micrometre silicone-oil (PDMS) droplets made sticky by dissolved polymer (depletion attraction). A dye, Nile red, glows differently where droplets press on each other, so super-resolution (STED) and confocal microscopes can find contacts and estimate how hard they push. New here: adding a dense fluorinated oil so droplets neither sink nor float, and tuning the liquid so the sample is see-through for 3D imaging.
+  - Matching the experiment to computer simulations lets the authors estimate the pulling (attractive) forces they cannot see directly. Repulsive-stress distributions from experiment and simulation agree closely, and compact, locally rigid clusters of droplets (including ones of around ten particles) tend to carry higher stress in the network.
+- **Why a beginner should care:** Self-assembled networks are held up by a few key load-bearing spots; this is a way to see where they are, particle by particle.
+- **Caveat:** A measurement-method paper on one model system; it does not yet test how gels break or flow (the authors suggest a shear stage next).
+
+<PubImg
+  src="/images/latest/2026-11-30-emulsion-gel-arms.png"
+  alt="Three stacked yellow-on-black confocal microscope images labelled a, b and c, with numbers 5.33, 6.67 and 11.7, showing round droplets with bright rims linked into branching chains and clumps; panel a has a 10 micrometre scale bar."
+  caption="Figure 5 from the paper: confocal images of gel arms made of sticky emulsion droplets at polymer concentrations 5.3, 6.7 and 11.7 times the gelation threshold: (a) single-string-like arms, (b) more compact, thicker arms, (c) larger droplets with more neighbours. Scale bar 10 micrometres."
+  credit="Cheng, Thijssen, Mauleon Amieva, Liverpool, Faers, Jack and Royall, arXiv:2611.33091, CC BY 4.0"
+  width={604}
+  height={784}
+/>
+
+### Stretch (adjacent)
+- **Long-Range Hydrodynamic Communication in Active Matter** (Abhishek Thakur, Bibaswan Ghosh; arXiv preprint, 2026-11-24): https://arxiv.org/abs/2611.32867 — a flock of surface-tension-driven (Marangoni) swimmers confined near the edge of a circular dish makes a symmetric rotor in the middle spin one way, without ever touching it; bigger flocks give steadier spinning.
+- **Stealthy Hyperuniform Collagen Arrays Impart Structural Color to Bird Skin** (Allison Culbert, Halona Dantes, Mahathi Narayanaswamy, Amanda L. Holt, Haina Wang, Alison M. Sweeney; arXiv preprint, 2026-11-25, CC BY-NC-SA 4.0): https://arxiv.org/abs/2611.35255 — bright blue bird skin gets its colour from collagen fibres arranged in a "disordered but evenly spread" pattern, and simulations suggest many such skins also reflect strongly in ultraviolet.
+- **Fimbriation alters bacterial colony morphogenesis in polymeric environments** (Udayanidhi Ramesh Kumar, Tanumoy Dhar, Sebastian Gonzalez La Corte, Sujit S. Datta, Patrick C. Cirino, Jacinta C. Conrad; arXiv preprint, 2026-11-27, CC BY-NC-SA 4.0): https://arxiv.org/abs/2611.37872 — in polymer-thickened fluid, E. coli with weak expression of hair-like fimbriae grow in thick "cables", while heavily fimbriated cells grow in one-cell-wide "strings".
+- **Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions** (Chieh-Chih George Yeh, Jin Gyun Lee, Paul Bogdan, Bhuvnesh Bharti, Thomas M. Truskett; arXiv preprint, 2026-11-27): https://arxiv.org/abs/2611.36794 — big and small beads in a magnetized ferrofluid form clusters whose shape and lifetime can be tuned with a magnetic field (experiments plus simulations).
+- **Computational Design of Customized Tendon-Driven Origami End-Effectors for Enveloping Grasp** (Zizhuo Wang, Peiwen Yang, Shuguang Li; arXiv preprint, 2026-11-27): https://arxiv.org/abs/2611.37275 — reinforcement learning designs a fold pattern for an origami gripper shaped to a target object, driven by one motor and a tendon.
+- **A Discrete Curvature Action for Origami Dynamical Systems** (Ryutaro Ichikawa, Mitsuru Shibayama; arXiv preprint, 2026-11-26, CC BY 4.0): https://arxiv.org/abs/2611.36577 — a geometry tool for predicting how fold patterns propagate along origami tubes.
+- **Beyond the Well-Mixed Smoluchowski Kinetics: Patterns Set Cluster Size in Mixtures of Attracting Particles** (Manuel Dedola, Ludovico Cademartiri, Lara Righi; arXiv preprint, 2026-11-26): https://arxiv.org/abs/2611.35946 — when attracting particles gather into droplets, labyrinths or bubbles, the pattern itself changes the cluster sizes that textbook "well-mixed" equations predict.
+- **Odd Viscosity-Driven Phase Separation in Chiral Active Mixtures** (Xiaoyi Wu, Tzer Han Tan, Hongbo Zhao; arXiv preprint, 2026-11-24): https://arxiv.org/abs/2611.32535 — theory for why clockwise and counter-clockwise spinners un-mix into separate domains.
+- **A Self-Organizing Swarm Control Model for Underwater Robots Based on Turing-Type Reaction-Diffusion Principles** (Takeshi Ishida; arXiv preprint, 2026-11-23): https://arxiv.org/abs/2611.31637 — underwater robots form swarms by only counting signals received on a short-range and a long-range channel, with no leader or coordinates (simulation).
+- **Reconfiguration of Externally Controlled Particles in Simple, Constructible Domains** (Sándor P. Fekete, Jonas Friemel, Jan-Marc Reinhardt, Christian Scheffer; arXiv preprint, 2026-11-27): https://arxiv.org/abs/2611.37557 — algorithms for rearranging particles that all move together when the "board" is tilted, in mazes that the particles themselves can build.
+- **Surfactant-Assisted Optothermal Binding of Plasmonic Colloids at a Droplet Interface** (Sumant Pandey, G V Pavan Kumar; arXiv preprint, 2026-11-27): https://arxiv.org/abs/2611.37431 — a low-power laser gathers 400 nm gold particles at an oil-water interface into reversible pairs, triples and small groups.
+- **Lattice models of chiral random motion: A short review** (E. Kalz, J. Wojcik, J. Uhlig, N. Sherf, Y. Roichman, R. Metzler; arXiv preprint, 2026-11-24, CC BY 4.0): https://arxiv.org/abs/2611.32743 — an accessible review of grid walks with a turning bias, linking spinning colloids, bacteria and programmable robots.
+- **Programmable Multiplexed DNA Self-Assembly Enables Combinatorial Gene Regulation** (Chang Feng, Pei Sun, Wei Guo and colleagues; Small, 2026-11-27): https://doi.org/10.1002/smll.76960 — metadata verified via Crossref.
+- **Self-Powered AC Dielectrophoretic Assembly of Nanomaterials Driven by Human Motion based TENG toward Sustainable Device Fabrication** (Mohammed Hadhi Pazhaya Puthanveettil and colleagues; Small, 2026-11-26): https://doi.org/10.1002/smll.76950 — metadata verified via Crossref; a motion-powered generator supplies the field that lines up nanomaterials.
+
+---
+
+## Safe classroom / discussion follow-ons
+
+1. **Bands or streams? (inspired by item 1):** In a gym or hallway, students walk slowly in the same direction (a "flock"). Rule A: if you are crowded, slow down. Rule B: if you are crowded, line up behind the person ahead. Run each rule for a minute and sketch from above: do crowds form walls across the hallway (bands) or lanes along it (streams)? Which rule moves everyone across the room faster? Walking only, no running.
+2. **Water-following diggers (inspired by item 2):** Make a shallow tray of damp sand (a baking tray or plastic tub). Pour a cup of water slowly at one end and mark where it runs. Use a spoon or finger as a "beaver" that may only scoop sand from spots that are wet. After each scoop round, pour another cup and repeat for five rounds. Do channels deepen and branch? Compare with "scoop anywhere" rounds. Wipe up spills; no tools beyond spoons.
+3. **Where is the load in a network? (inspired by item 3):** Build a "gel" from mini marshmallows (or modelling-clay balls) and toothpicks: loose chains versus compact triangle-rich clusters. Rest a paper plate with coins on top and add coins until something sags. Which joints fail first? Discuss why compact, triangle-rich clusters carry more load. (Do not eat materials after handling; skip toothpicks for young children and use straws and tape.)
+
+## Key idea of the day
+
+Structure emerges from feedback between parts and their surroundings: aligned swimmers pull more swimmers into dense lanes, digging agents reshape the ground that then steers their digging, and a sticky droplet network concentrates stress in a few compact clusters. These are one lab experiment with theory, one single-site simulation, and one measurement method, so treat them as a starting point, not finished technology.
