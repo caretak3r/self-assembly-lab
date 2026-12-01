@@ -1,0 +1,109 @@
+# Digest — 2026-12-01
+
+*Curated America/New_York (ET). Verified via the arXiv new listings for Tuesday 2026-12-01 (cond-mat.soft, cs.RO, physics.bio-ph, nlin.AO, cs.MA, cond-mat.stat-mech, physics.chem-ph, q-bio.BM, physics.flu-dyn), the arXiv API (partly rate-limited today), arXiv abstract and HTML pages, and Crossref (published window 2026-11-28 to 2026-12-01).*  
+*Focus: items since the 2026-11-30 digest, covering submissions 2026-11-27 to 2026-11-30. Items covered earlier are not repeated. All three highlights are arXiv preprints, read at abstract level plus figure captions and selected sections.*
+
+<Callout type="warning">
+Frame these as **frontier progress**, not finished technology. Applications remain mostly simulation, tabletop hardware, or lab-scale experiments.
+</Callout>
+
+## At a glance
+
+```mermaid
+flowchart LR
+  A[Self-organization today] --> B[Active droplets]
+  B --> B2[Fuel-driven droplets rain down, merge and shrink in a repeating cycle: a clock without a clock reaction]
+  A --> C[Active clusters]
+  C --> C2[A trapped swarm picks orbits with 1, 2, 3 or 4 loops, labelled by a whole-number winding count]
+  A --> D[Field-directed colloids]
+  D --> D2[Rust-mineral capsules lie flat, stand up, ribbon or bundle depending on the field you apply]
+```
+
+*Diagram: original illustration of this digest's key ideas (not from the papers).*
+
+## Highlights
+
+### 1. How gravity turns active, chemically-fueled droplets into oscillators
+- **Authors:** Advait Thatte, Judit Sastre, Job Boekhoven, Christoph A. Weber
+- **Date / venue:** arXiv preprint, submitted 2026-11-28 (physics.bio-ph), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2611.38754
+- **Tidbits:**
+  - Most chemical "clocks" (like the famous colour-flipping Belousov-Zhabotinsky reaction) need a special reaction network that itself oscillates. This paper asks whether **droplets alone**, fed by a steady supply of fuel, can keep time.
+  - It builds a model of an earlier experiment by the same group in which chemically fueled **coacervate** droplets (liquid blobs that separate out like oil in vinegar) sat inside a small "synthetic cell" compartment and pulsed regularly for hundreds of cycles. Fuel turns a precursor into droplet material; inside droplets that material is slowly switched back off and leaks out.
+  - The cycle in the model: new droplets **nucleate at the top**, grow, and **sink together as a pulse**; they **fuse** into a droplet layer at the bottom, which is now too big for its chemically chosen size and **shrinks**, releasing material that pushes the top back over the edge into nucleating again. The period is set by how fast droplets nucleate plus how fast they sink, and nucleation speed decides whether you get one clean pulse, several waves, or a steady "droplet rain".
+- **Why a beginner should care:** A rhythm can come from shape, gravity and growth rules rather than from a fancy reaction, which is a design idea for synthetic cells with a built-in clock.
+- **Caveat:** A theory and simulation paper matched to one experimental system; it does not build new hardware, and "programmable internal clock" for synthetic cells is a future goal.
+
+<PubImg
+  src="/images/latest/2026-12-01-droplet-oscillator-cycle.jpg"
+  alt="Multi-panel figure. Panel a: a cycle diagram with four steps, nucleation at top, sedimentation, fusion at bottom, and shrinkage of the wetted layer. Panel b: a tall purple box with small yellow droplets near the top, larger ones near the bottom, and an orange droplet layer on the floor. Panels c and f: line plots. Panel d: two concentration traces over 10 minutes, the top one wiggling. Panel e: three snapshots showing droplets fusing with the floor layer, the layer shrinking, and tiny new droplets appearing at the top."
+  caption="Figure 2 from the paper: the four-stage cycle. New droplets nucleate at the top (i), sink (ii), fuse with the bottom layer (iii), and the oversized layer shrinks back toward its chemically selected height (iv), releasing material that triggers the next round of nucleation."
+  credit="Thatte, Sastre, Boekhoven and Weber, arXiv:2611.38754, CC BY 4.0"
+  width={1400}
+  height={683}
+/>
+
+### 2. Orbit topology of clusters in active matter
+- **Authors:** Iman Abdoli, Marco Musacchio, Lorenzo Caprini, Hartmut Löwen
+- **Date / venue:** arXiv preprint, submitted 2026-11-30 (cond-mat.soft), CC0 (public domain)
+- **Link:** https://arxiv.org/abs/2611.41234
+- **Tidbits:**
+  - Groups of self-driven units (colloids, cells, bacteria, robot swarms) often clump into a moving **active cluster** that travels as one blob while its members keep jostling inside. Topology in active matter has mostly been used to describe defects in ordered patterns; this paper uses it to classify the **path the whole cluster takes**.
+  - In simulations, soft-repelling particles that **self-align** (each one's push slowly turns toward the way it is actually moving) sit in a smooth, stretched bowl-shaped trap. Making the trap more elongated makes the cluster's centre trace closed orbits with **1, 2, 3 or 4 loops** (a circle, a figure-eight, and longer chains of lobes), labelled by a whole-number "winding" count. A particle simulation and a smoothed density theory give the same loop counts.
+  - The same integer shows up in the statistics: the cluster's probability current forms one circulating cell per loop, while flows inside the cluster are organised differently.
+- **Why a beginner should care:** "How many loops?" is a simple, robust way to tell apart collective motions, which could help compare swarm robots, cell clusters and colloids using one label.
+- **Caveat:** Simulation and theory only, in one smooth trap shape; the authors list obstacles, chirality and noise-driven switching as open questions.
+
+<PubImg
+  src="/images/latest/2026-12-01-orbit-topology.png"
+  alt="Grid of eight plots in two columns, labelled BD simulations and DDFT. Each shows a rainbow-coloured closed path of the cluster centre: from bottom to top, a circle (one loop), a figure-eight (two loops), a three-lobed chain, and a four-lobed chain, with red and blue shaded lobes. A bottom strip plots loop number from 1 to 4 rising in steps as the anisotropy value alpha goes from 1 to 8."
+  caption="Figure 3 from the paper: centre-of-mass orbits of the active cluster in particle (BD) and density-theory (DDFT) calculations. As the trap anisotropy alpha grows from 1 to 8, the orbit steps from one loop to two, three and four; the bottom panel shows the loop number climbing in discrete steps."
+  credit="Abdoli, Musacchio, Caprini and Löwen, arXiv:2611.41234, CC0 1.0"
+  width={1100}
+  height={1010}
+/>
+
+### 3. Multi-field induced collective behavior and tunable assembly of capsule-shaped Hematite particles
+- **Authors:** Jehan Daftari, Indira Barros, Indrani Chakraborty
+- **Date / venue:** arXiv preprint, submitted 2026-11-28 (cond-mat.soft)
+- **Link:** https://arxiv.org/abs/2611.38591
+- **Tidbits:**
+  - Hematite is the iron oxide in rust-red minerals. Here it is made into capsule-shaped particles about 1 micrometre long that respond to **both** electric and magnetic fields, so one batch of building blocks can be steered into several structures.
+  - With an AC electric field: at 5 kHz capsules **lie flat**; by 50 kHz they **stand up** along the field; at 500 kHz they **bundle** together. A weak steady magnetic field (1.7 mT) instead lines them up **side by side into ribbons**, showing their magnetic moment points across the capsule's waist. Applying both fields together, the two torques cooperate at 5 kHz and compete at 50 kHz; calculations and finite-element modelling explain the trends.
+  - Making the water basic (pH 8 to 10) gives **"living" crystals** that constantly break, swap members and re-form, and fall apart when the field is switched off. At 500 kHz the capsules can **trap silica beads**, release them by switching to 50 kHz, and a non-uniform magnetic field can drag the clusters around.
+- **Why a beginner should care:** It shows "field programming": the same particles build different structures depending on which knob (frequency, magnet direction, pH) you turn.
+- **Caveat:** Single-lab microscope experiments with one particle type; cargo trapping is a demonstration, not a delivery system. arXiv nonexclusive license, so the sketch below is our own drawing.
+
+<PubImg
+  src="/images/latest/2026-12-01-hematite-capsule-modes.svg"
+  alt="Four grey panels of rust-coloured capsules seen from above. Low AC frequency, 5 kHz: capsules lying flat and spread out. Higher AC, 50 kHz: capsules seen end-on as dots, standing up. Magnet in the plane: three rows of capsules stacked side by side into ribbons, with a blue arrow labelled magnetic field. High AC, 500 kHz: small rings of capsules, one wrapped around an orange silica bead."
+  caption="Sketch drawn for this digest of the four behaviours the paper reports for one batch of hematite capsules, one field setting per panel. Positions and counts are invented for the sketch, not data from the paper."
+  credit="Original illustration by Self-Assembly Lab; concept from Daftari, Barros and Chakraborty, arXiv:2611.38591"
+  width={720}
+  height={330}
+/>
+
+### Stretch (adjacent)
+- **Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge** (Liam Bray, Nicholas Cheng; arXiv preprint, 2026-11-30): https://arxiv.org/abs/2611.41702 — from one 12-second test drive, a modular robot team gets a statistically guaranteed lower bound on how well each possible split or merged configuration could move, before it reconfigures (simulation with mecanum-wheeled modules).
+- **MARCH: Morphable Affine Robot with Cellular Hierarchy** (Eric Lewis, Mile Chen, Hossein Rastgoftar; arXiv preprint, 2026-11-28): https://arxiv.org/abs/2611.38555 — a seven-cell shape-changing ground vehicle (three omnidirectional robots, four unpowered cells, nine actuated joints) stretches and shears as one body; friction and wheel slip limit how well it tracks the target shape.
+- **Chemotaxis-induced clustering of self-propelled rods** (Shun Sakurai, Nariya Uchida; arXiv preprint, 2026-11-29): https://arxiv.org/abs/2611.39916 — in simulations, rod swimmers that steer toward a chemical (turning or drifting) form larger clusters, and drift-type chemotaxis keeps clustering going at higher noise.
+- **Shear No-Go Theorem and Poiseuille Focusing of Chiral Active Particles** (Yating Wang, Hao Wu; arXiv preprint, 2026-11-30, CC BY 4.0): https://arxiv.org/abs/2611.41441 — a proof that simple uniform shear cannot sort left- and right-spinning swimmers sideways, while pipe-like (curved-profile) flow can focus them to different positions.
+- **First Encounter Kinetics of Active Particles** (Marc Robin Riebes, Reza Shaebani; arXiv preprint, 2026-11-28, CC BY-NC-ND 4.0): https://arxiv.org/abs/2611.38989 — theory for how fast two self-propelled walkers find each other in a box; the best strategy is often a fast, straight-moving searcher paired with a slow, wiggly one.
+- **Superselectivity and the Thermodynamics of Biomolecular Condensation** (Charley Schaefer; arXiv preprint, 2026-11-27): https://arxiv.org/abs/2611.38247 — links many-handed "sticker" binding to droplet formation in cells, predicting that too much linker actually weakens attraction (applied to the algal pyrenoid).
+- **ESSbots: Co-Designing Embodied Social Swarm Robot Interaction for Fostering Teen Social Connection** (Elizabeth Reid, Karon E. MacLean and colleagues; arXiv preprint, 2026-11-29): https://arxiv.org/abs/2611.39224 — 26 teens co-designed small swarm robots that let remote friends send touch and play behaviours (companion concept paper: https://arxiv.org/abs/2611.39178).
+- **Various phases of active matter emerging from bacteria and their implications** (Kazumasa A. Takeuchi, Daiki Nishiguchi; Physical Review E, 2026-11-30): https://doi.org/10.1103/f9sj-g3ps — metadata verified via Crossref.
+- **Magnetic active matter across scales** (Francisca Guzmán-Lastra, Margaret Rosenberg, Marco Musacchio, Lorenzo Caprini, Hartmut Löwen; Current Opinion in Colloid & Interface Science, 2026-12): https://doi.org/10.1016/j.cocis.2026.102073 — review; metadata verified via Crossref.
+- **High-throughput methods for studying protein self-assembly** (Mariano Martín, Alice Lissmatz, Benedetta Bolognesi; Current Opinion in Structural Biology, 2026-12): https://doi.org/10.1016/j.sbi.2026.103353 — review; metadata verified via Crossref.
+- **In memoriam George M. Whitesides (1939–2026): The chemist who changed the questions we ask** (Geoffrey A. Ozin; Matter, 2026-12): https://doi.org/10.1016/j.matt.2026.103140 — a tribute to one of the founders of modern molecular and colloidal self-assembly; metadata verified via Crossref.
+
+---
+
+## Safe classroom / discussion follow-ons
+
+1. **Rain, puddle, repeat (inspired by item 1):** Make a classic "lava lamp" bottle: a clear bottle one quarter full of water with a few drops of food colouring, topped up with vegetable oil, then drop in a quarter of a fizzing antacid tablet (adult supervision, lid off). Coloured blobs rise, release their gas, and sink again. Time five up-and-down cycles with a phone stopwatch and discuss what sets the rhythm: how fast blobs form, or how fast they travel? This is a bubble-driven analogy, not the paper's chemistry. Wipe spills; do not drink.
+2. **Count the loops (inspired by item 2):** Students walk slowly in a group inside a taped oval on the floor, following one rule: keep walking roughly the way you are already going, and do not bump anyone. Film from above (or have an observer trace the group's centre on paper). Try a round shape, then a long thin oval. Does the group's path become a circle, a figure-eight, or something with more loops? Walking only.
+3. **One kit, many structures (inspired by item 3):** Give each team the same bag of bar magnets (or magnetic building tiles) and paper clips. Challenge: make three different arrangements just by changing one "rule" (all magnets lying flat, all standing on end, pushed together by a long magnet on the side) and see whether a paper clip "cargo" gets trapped. Keep small magnets away from young children and from phones and pacemakers.
+
+## Key idea of the day
+
+The same parts can produce very different collective behaviour when you change one outside condition: gravity turns steadily fed droplets into a clock, a stretched trap makes a swarm choose orbits with a countable number of loops, and switching field frequency, magnet direction or pH sends identical capsules into flat, standing, ribbon or bundle states. These are one theory paper matched to an experiment, one simulation study, and one single-lab experiment, so treat them as a starting point, not finished technology.
