@@ -5,3 +5,6 @@ out/
 *.log
 .env*
 .pagefind/
+
+# Daily quick-lesson video build cache (rebuildable from scripts/video-specs)
+scripts/video-work/

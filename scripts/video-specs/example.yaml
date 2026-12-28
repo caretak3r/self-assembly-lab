@@ -1,0 +1,62 @@
+# Example daily quick-lesson spec. Copy to scripts/video-specs/YYYY-MM-DD.yaml and edit.
+# Beat type key may be "slide" (as in hyperscale-prep) or "type".
+date: 2026-12-01
+title: "Droplets that tick, clusters that loop, capsules you can steer"
+
+beats:
+  - slide: title
+    heading: "How parts organize themselves"
+    sub: "A quick Socratic lesson from today's self-assembly digest"
+    say: >
+      Welcome to today's Self-Assembly Lab quick lesson.
+      I'll ask you two questions. After each one, pause and think, and answer out loud before I do.
+
+  - slide: question
+    q: "Can droplets keep a rhythm without an oscillating chemical reaction?"
+    say: >
+      First question. Can droplets keep a rhythm without an oscillating chemical reaction?
+    pause: 6
+
+  - slide: answer
+    heading: "Yes: gravity plus growth can make a clock"
+    bullets:
+      - "Fuel-fed droplets form at the top of a tiny container"
+      - "They sink and merge into a layer at the bottom"
+      - "The layer shrinks, and the next round of droplets begins"
+    say: >
+      Yes. In a model matched to an earlier experiment, chemically fueled droplets form at the top,
+      sink, and merge into a layer at the bottom. That layer then shrinks and sets off the next round.
+      The rhythm comes from how fast droplets form and how fast they fall.
+
+  - slide: diagram
+    heading: "The droplet cycle"
+    image: images/latest/2026-12-01-droplet-oscillator-cycle.jpg
+    caption: "Fuel-driven droplet oscillator cycle"
+    say: >
+      Look at the cycle. Formation at the top, falling, merging at the bottom, and shrinking
+      are linked in a loop, so the container keeps time.
+
+  - slide: question
+    q: "What happens to a clump of self-driven particles when its trap gets more stretched?"
+    say: >
+      Second question. What happens to a clump of self-driven particles when its trap gets more stretched?
+    pause: 6
+
+  - slide: diagram
+    heading: "Loop-counted orbits"
+    image: images/latest/2026-12-01-orbit-topology.png
+    caption: "Active clusters trace a whole number of loops"
+    say: >
+      The clump moves in a circle, then a figure eight, then three or four lobes,
+      as the trap gets more stretched. Two simulation methods agree on the loop counts.
+
+  - slide: recap
+    heading: "Remember"
+    bullets:
+      - "A rhythm can come from growth and gravity, not only from chemistry"
+      - "The shape of the surroundings can set the shape of the motion"
+      - "Most of this is still model, simulation, or single-lab work"
+    say: >
+      To recap. A rhythm can come from growth and gravity, not only from chemistry.
+      And the shape of the surroundings can set the shape of the motion.
+      Keep in mind that this is still early, lab-scale or simulation work.

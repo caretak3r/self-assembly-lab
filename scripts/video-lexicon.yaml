@@ -1,0 +1,7 @@
+# Optional pronunciation fixes for the narration only; captions keep the written form.
+# Keys match whole tokens, case-sensitively.
+arXiv: archive
+DNA: D N A
+UV: U V
+kHz: kilohertz
+nm: nanometers
