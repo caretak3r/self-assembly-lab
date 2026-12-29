@@ -1,0 +1,110 @@
+date: 2026-12-29
+title: "Robots that rebuild, swarms that cooperate, and parts with built-in rules"
+
+beats:
+  - slide: title
+    heading: "How do parts organize themselves?"
+    sub: "A quick lesson from the December 29 self-assembly digest"
+    say: >
+      Welcome to today's Self-Assembly Lab quick lesson.
+      We'll look at robots that rebuild themselves, swarms that work together,
+      and tiny parts that find their own places.
+      I'll ask four questions. After each one, pause and think before I explain.
+
+  - slide: question
+    q: "Could a robot rebuild itself after falling apart?"
+    say: >
+      First question. Could a robot rebuild itself after falling apart?
+    pause: 5
+
+  - slide: answer
+    heading: "Small magnetic modules assemble and fold"
+    bullets:
+      - "Magnetic agitation gathers modules into flat patterns"
+      - "Temperature changes fold them into 3D robots"
+      - "Repeated cycles let broken robots reassemble"
+    say: >
+      In one laboratory experiment, yes. Seven millimeter magnetic modules gather into flat patterns.
+      Changes in temperature then fold those patterns into three dimensional robots,
+      shaped like crayfish, spiders, scorpions, or geckos.
+      If a robot breaks apart, heating flattens its modules, and the next cycle reassembles them.
+      The system works in water and relies on external magnets and temperature controls.
+
+  - slide: question
+    q: "How can a swarm steer a payload without a leader?"
+    say: >
+      Second question. How can a swarm of robots steer a payload through a maze without a leader?
+    pause: 5
+
+  - slide: diagram
+    heading: "Robot bodies create cooperative pushing"
+    image: images/latest/2026-12-29-swarm-transport.png
+    caption: "Calvo, Buise and Ben Zion, arXiv:2612.30835, CC BY 4.0"
+    say: >
+      Look at these robots. Their physical shape determines whether they turn away from a boundary
+      or push toward it. The design lets groups push a payload together, but the direction starts out random.
+      In the picture, you can see two robot designs and physical tests with different numbers of robots.
+
+  - slide: answer
+    heading: "Body shape plus messages between neighbors"
+    bullets:
+      - "Physical design creates cooperative pushing"
+      - "Neighbors relay scores to guide the payload"
+      - "No central controller is needed"
+    say: >
+      The direction comes from simple communication.
+      Neighboring robots pass scores to one another, and that guides the payload toward the target.
+      The researchers showed cooperative transport with physical robots.
+      They used simulations to test how the swarm handles larger mazes and changing walls.
+
+  - slide: question
+    q: "Does every microscopic light chip have to be placed one by one?"
+    say: >
+      Third question. Does every microscopic light chip have to be placed one by one?
+    pause: 5
+
+  - slide: answer
+    heading: "A fluid helps many chips assemble at once"
+    bullets:
+      - "Microscopic LEDs travel to prepared sites in a fluid"
+      - "They align themselves and form electrical connections"
+      - "Reported assembly rate: over 12,000 chips per minute"
+    say: >
+      Not necessarily. Researchers carried microscopic light emitting diodes in a fluid
+      to an array of prepared sites. The chips attached, aligned themselves, and formed electrical connections.
+      The team reported assembling more than twelve thousand chips per minute,
+      and built a working display.
+      But the process needs carefully controlled conditions, including acid and molten solder,
+      so this is a specialized laboratory and manufacturing technique.
+
+  - slide: question
+    q: "What do these different examples have in common?"
+    say: >
+      Last question. What do these different examples have in common?
+    pause: 5
+
+  - slide: answer
+    heading: "Local rules shape the whole assembly"
+    bullets:
+      - "Shape and matching rules guide what forms"
+      - "Environment and local messages guide the process"
+      - "A small change can alter the whole assembly"
+    say: >
+      In each case, the design rules are built into the parts and their surroundings.
+      Shape, stickiness, and local messages help decide which structures form and how they move.
+      Changing one local rule can change the behavior of the whole assembly.
+      For example, DNA tiles in another study stay separate until they recognize two markers
+      on a tumor cell, and then join into a larger network.
+
+  - slide: recap
+    heading: "Try it with paper cards"
+    bullets:
+      - "Make cards that join only at matching colors"
+      - "Assemble a flat pattern, then fold it into 3D"
+      - "Today's finds are early lab work, theory, or simulation"
+    say: >
+      For a classroom activity, make large paper cards that join only when their colors match.
+      Build a flat pattern and fold it into a three dimensional shape.
+      Then change the joining rule and see what happens.
+      Remember, today's finds are mostly lab-scale experiments, theory, or simulations,
+      and real-world applications are still early.

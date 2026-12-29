@@ -1,0 +1,185 @@
+# Digest — 2026-12-29
+
+*Curated America/New_York (ET). Verified via the arXiv API and arXiv abstract and HTML pages, Crossref, Europe PMC, PubMed Central, and the White Rose institutional repository. All source links returned the corresponding paper.*  
+*Focus: items published or submitted from 2026-12-02 to 2026-12-29, since the 2026-12-01 digest. Items covered earlier are not repeated. The eight finds include three journal articles and five arXiv preprints; summaries are based on abstracts, with selected figure captions for the illustrated papers.*
+
+<Callout type="warning">
+Frame these as **frontier progress**, not finished technology. These finds are mostly lab-scale experiments, theory, or simulations, and real-world applications are still early.
+</Callout>
+
+## Watch: today's quick lesson (3:20)
+
+<video controls preload="metadata" playsInline poster="/self-assembly-lab/videos/2026-12-29-poster.png" style={{width: "100%", borderRadius: 8, background: "#0d1117"}}>
+  <source src="https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2026-12-29.mp4" type="video/mp4" />
+  <track kind="captions" src="/self-assembly-lab/videos/2026-12-29.vtt" srcLang="en" label="English" default />
+</video>
+
+Captions are on by default (CC button to toggle). If the video won't play inline, [download the MP4](https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2026-12-29.mp4) (2.4 MB).
+
+## At a glance
+
+```mermaid
+flowchart LR
+  A[Self-assembly highlights] --> B[Self-folding robots]
+  B --> B2[Magnetic modules assemble, fold into 3D robots, and rebuild after breaking]
+  A --> C[Robot swarms]
+  C --> C2[Body shape creates cooperative pushing and neighbor messages steer the payload]
+  A --> D[Microscopic LEDs]
+  D --> D2[Fluid carries tiny light chips to sites where they align and connect]
+  A --> E[DNA tiles]
+  E --> E2[Two cell markers trigger small DNA tiles to form a larger network]
+```
+
+*Diagram: original illustration of this digest's key ideas (not from the papers).*
+
+## Highlights
+
+### 1. Magnetic Field-Assisted 3D Robot Formation and Structural Reconstruction Through Self-Assembly and Self-Folding
+- **Authors:** Junyi Han, Jakub W. Schmidt, Xiao Chen, Ahmed Hafez, Shuhei Miyashita
+- **Date / venue:** Advanced Materials, published online 2026-12-04, CC BY 4.0
+- **Link:** https://eprints.whiterose.ac.uk/id/eprint/248840/
+- **Source note:** University repository copy; DOI: 10.1002/adma.75920
+- **In one sentence:** Small magnetic building blocks gather into flat patterns and fold themselves into 3D animal-shaped robots that can move and rebuild after falling apart.
+- **Tidbits:**
+  - Each component is 7 mm and weighs 0.17 g. Magnetic agitation assembles the components into flat patterns, and temperature-driven, origami-like folding then turns those patterns into 3D structures.
+  - The resulting robots resemble crayfish, spiders, scorpions and geckos. They move in response to changes in a magnetic field while in water.
+  - During the next formation period, heating makes the modules unfold into flat shapes, after which they reassemble. Repeated magnetic and thermal cycles let even extensively disassembled robots re-form and move again. The authors show a six-hour formation period followed by a two-hour activity period.
+- **Why a beginner should care:** A robot does not always need a person to put every piece in place: the building blocks and repeated changes in their environment can do the assembling and rebuilding.
+- **Caveat:** A laboratory system in water that depends on external electromagnetic coils and controlled temperature cycles. Reconstruction follows a preset cycle without feedback about the damage (open-loop), and each assembly cycle takes hours.
+
+<PubImg
+  src="/images/latest/2026-12-29-self-folding-robots.jpg"
+  alt="Overview figure showing small robot modules beside a finger, a cycle from loose modules to flat and folded animal shapes, electromagnetic coils around a water workspace, a time chart, and four colourful animal-shaped robots."
+  caption="Figure 1 from the paper: small modules self-assemble into flat patterns, fold into 3D robots, move, and can flatten and reassemble after breaking. The other panels show the magnetic setup, the cycle of water level, temperature and magnetic field, and four animal-shaped robots."
+  credit="Han, Schmidt, Chen, Hafez and Miyashita, Advanced Materials (2026), doi:10.1002/adma.75920, CC BY 4.0; cropped from the PDF"
+  width={988}
+  height={1116}
+/>
+
+### 2. A mazing swarm transports a payload to target using embodied and decentralized interactions
+- **Authors:** Eduardo Calvo, Luco Buise, Matan Yah Ben Zion
+- **Date / venue:** arXiv preprint, submitted 2026-12-18 (cs.RO), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.30835
+- **In one sentence:** A team of simply shaped robots pushes a payload together, and neighbours pass messages to steer it through a maze without a central controller.
+- **Tidbits:**
+  - The physical design gives the robots their turning behaviour: an offset in the design makes a pushed robot rotate, and the curvature of its outer shape determines whether it moves away from boundaries or pushes toward them.
+  - This physical layer makes cooperative transport appear spontaneously, but in a random direction. A minimal communication protocol adds direction by passing scores between neighbouring robots.
+  - The robots do not need explicit sensing of the payload or obstacles, and the swarm does not need global information or a direct line of sight to the target. Physical robots demonstrated cooperative transport; simulations tested scaling, maze changes and navigation to a target.
+- **Why a beginner should care:** Some of the 'thinking' can live in a robot's body, leaving only a small amount of communication to coordinate the group.
+- **Caveat:** The physical experiments establish cooperative pushing; the evidence for scalability and adaptation to changing mazes comes from numerical simulations.
+
+<PubImg
+  src="/images/latest/2026-12-29-swarm-transport.png"
+  alt="Robot diagrams and photographs show two designs, illustrations of orange robots surrounding a grey disk, and overhead photos of physical robots moving a white payload, alongside a speed plot."
+  caption="Figure 2 from the paper: two robot designs, one that turns away from obstacles (a) and one that pushes into them (b), with illustrations of robots gathering around and pushing a circular payload (c, d). Physical-robot trials show payload paths for 7 and 50 robots (e)."
+  credit="Calvo, Buise and Ben Zion, arXiv:2612.30835, CC BY 4.0; resized"
+  width={1400}
+  height={519}
+/>
+
+### 3. Microscopic light-emitting diode integration by fluidic self-assembly
+- **Authors:** Alper K. Soydan, Nishchay A. Isaac, Guru A. Kambala, Christoph Baumer, Katharina Freiberg, Mohammad S. B. Arif, Soumya Biswas, Arka Mukherjee, Stephanie Lippmann, Andreas Bund, Heiko O. Jacobs
+- **Date / venue:** Nature, published online 2026-12-09, CC BY 4.0
+- **Link:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13877492/
+- **Source note:** Open full text on PubMed Central; DOI: 10.1038/s41586-026-11402-w
+- **In one sentence:** Thousands of microscopic light-emitting chips carried by a fluid settle into their own places and make electrical connections at the same time.
+- **Tidbits:**
+  - The microLEDs are 18 by 18 by 2 micrometres. They attach to an array of receptor sites made with molten solder, align themselves and form electrical connections.
+  - The authors report 99.77% assembly yield at rates above 12,000 chiplets per minute, reaching 99.92% at 75 seconds.
+  - High yield required three conditions together: a mobile mixture of chiplets, a precisely tuned acid concentration in the fluid, and strong suppression of oxidation. The team built a working self-assembled microLED display.
+- **Why a beginner should care:** Self-assembly can place many tiny components in parallel, instead of picking up and positioning one chip at a time.
+- **Caveat:** A specialized microfabrication process using molten solder and acid. The demonstration is a single type of chip on a specially prepared array.
+
+### 4. Spatiotemporally Programmed DNA Tile Assembly Coordinates Tumor Penetration and Retention for In Vivo Imaging
+- **Authors:** Liangqing Lu, Yanghong Zhao, Qionglin Zhou, Xinxin Xiao, Fang Ni, Junyu Teng, Te Wang, Haoran Yan, Bin Qiao, Yuxiang Ji, Qiang Wu, Yanan Peng
+- **Date / venue:** Advanced Science, published 2026-12-08, CC BY 4.0
+- **Link:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13848660/
+- **Source note:** Open full text on PubMed Central; DOI: 10.1002/advs.79235
+- **In one sentence:** Small DNA tiles are designed to stay separate until they recognize two markers on tumor cells, where they join into a larger network for imaging.
+- **Tidbits:**
+  - Small probes can travel through tissue more easily, while larger assemblies tend to stay where they arrive. This system tries to get both advantages by changing size at the right place and time.
+  - The DNA tiles carry two kinds of binding molecules that recognize the tumor-associated markers EpCAM and PD-L1. Recognizing both at the surface of a tumor cell triggers the tiles to assemble into micron-sized DNA networks.
+  - The networks are retained better in place and bring together fluorescent labels to strengthen the imaging signal. The authors report imaging in living organisms.
+- **Why a beginner should care:** Assembly can be conditional: building blocks remain small and separate until they detect a specific combination of signals.
+- **Caveat:** A preclinical research study; the abstract does not establish that this imaging method is ready for patients.
+
+### 5. Chirality and Diameter Selection in Peptide Nanotubes Arising from Microscopic Lattice Shear
+- **Authors:** Li Deng, Yanting Wang
+- **Date / venue:** arXiv preprint, submitted 2026-12-07 (cond-mat.soft), arXiv nonexclusive license
+- **Link:** https://arxiv.org/abs/2612.10997
+- **In one sentence:** A mathematical theory explains how a slight slant in the packing of short protein chains makes them form twisted ribbons that curl into tubes of a predictable width.
+- **Tidbits:**
+  - Peptides are short chains of amino acids. Chiral (handed) peptide assemblies progress from narrow twisted ribbons to wider helical ribbons and then to closed nanotubes.
+  - The theory connects a microscopic shear angle, meaning how slanted the molecular packing is, to the bending and twisting of the whole structure.
+  - The direction of the slant selects the handedness of the larger structure. The theory also gives formulas for tube radius and pitch and can be run in reverse to infer molecular packing from the visible shape.
+- **Why a beginner should care:** Looking at the shape of a large twisted object can reveal something about the much smaller pattern inside it.
+- **Caveat:** Theory compared with previously published data on peptide nanotubes, other nanoribbons and macroscopic strips; no new experiments are reported in the abstract.
+
+### 6. Polymer-tail-regulated self-assembly and collective dynamics of active colloids
+- **Authors:** Minakshi Jangir, Shibananda Das
+- **Date / venue:** arXiv preprint, submitted 2026-12-11 (cond-mat.soft), arXiv nonexclusive license
+- **Link:** https://arxiv.org/abs/2612.18758
+- **In one sentence:** In simulations, tiny self-moving particles with flexible tails form larger groups when they move gently but break apart when they move too strongly.
+- **Tidbits:**
+  - Each simulated particle has an attractive, self-propelled head and a flexible passive tail. The simulations are two-dimensional.
+  - At low concentration, weak propulsion turns small aggregates into large clusters. Stronger driving stretches the tails, which may shield the attractive heads and make it harder for clusters to merge.
+  - Different groups stay still, travel, rotate or spin. The balance depends on tail length, attraction strength and concentration.
+- **Why a beginner should care:** A part that does not provide any power, like the passive tail, can still control how the active parts organize.
+- **Caveat:** Two-dimensional Brownian dynamics simulation; the shielding effect of the tails is proposed as a possible explanation.
+
+### 7. Anti-synchronization in self-assembling Brownian oscillators
+- **Authors:** Tim E. Veenstra, René van Roij, Marjolein Dijkstra
+- **Date / venue:** arXiv preprint, submitted 2026-12-08 (cond-mat.soft), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.13522
+- **In one sentence:** Simulated particles that each have their own rhythm can keep alternating patterns, with neighbours out of step, as long as they remain free to move and rearrange.
+- **Tidbits:**
+  - The model couples where particles are to the timing, or phase, of their oscillations. Depending on the settings, particles form synchronized groups, out-of-step crystals, or disordered states.
+  - Some disordered, gel-like states keep a global alternating pattern. Freezing the particles in place makes these states unstable, while allowing particles to move and change neighbours preserves them.
+  - The authors suggest that rearranging a network may help maintain rhythms in which different parts take opposite turns.
+- **Why a beginner should care:** Coordination does not always mean everyone doing the same thing at once, and moving around can sometimes help keep a group organized.
+- **Caveat:** Computer simulations of a model developed for colloidal oscillators; connections to cells or brains are suggested possibilities only.
+
+<PubImg
+  src="/images/latest/2026-12-29-antisynchronized-oscillators.png"
+  alt="Four simulation snapshots on black backgrounds showing clusters and scattered red and blue dots at different densities."
+  caption="Figure 5 from the paper: simulated oscillators at different temperatures and packing fractions. The panels show clusters and dispersed particles, with colours distinguishing oscillator phases."
+  credit="Veenstra, van Roij and Dijkstra, arXiv:2612.13522, CC BY 4.0"
+  width={426}
+  height={426}
+/>
+
+### 8. Crosstalk Accelerated Self-Limiting Assembly
+- **Authors:** Andrew Bo Xiong Lasher, Gregory Snyder, Chrisy Xiyu Du
+- **Date / venue:** arXiv preprint, submitted 2026-12-09 (cond-mat.soft), arXiv nonexclusive license
+- **Link:** https://arxiv.org/abs/2612.15825
+- **In one sentence:** Simulations show that a moderate amount of less-specific sticking between building blocks can speed up assembly without reducing the number of correct structures.
+- **Tidbits:**
+  - Fully specific building blocks can make accurate structures, but having many different interactions can make assembly very slow.
+  - Researchers usually try to minimize crosstalk, meaning interactions with partners that are not the intended match, because it can create wrong structures.
+  - In a minimal model of particles with sticky patches, every tested level of crosstalk increased the initial rate of forming correct bonds. Beyond a crossover point, however, more crosstalk began to reduce the yield of the desired structure.
+- **Why a beginner should care:** Perfect specificity is not always the fastest route; a little tolerance can help, up to a limit.
+- **Caveat:** Molecular dynamics simulations and theory for a minimal patchy-particle model; the best amount of crosstalk may differ in real materials.
+
+## Concept sketch
+
+<PubImg
+  src="/images/latest/2026-12-29-top-finds.svg"
+  alt="Three illustrated panels summarizing self-folding robot modules, cooperative swarm transport, and fluidic assembly of microscopic LEDs."
+  caption="Original illustration of the top three finds: the starting parts, what drives them, and the resulting structure. This is a schematic, not data from the papers."
+  credit="Original illustration by Self-Assembly Lab"
+  width={900}
+  height={330}
+/>
+
+---
+
+## Safe classroom / discussion follow-ons
+
+1. **Match and fold (inspired by items 1 and 4):** Give students large paper-card squares with different coloured edges or hook-and-loop tape. Only matching colours may join. Build a flat pattern, mark fold lines, and fold it into a 3D shape. Then make DNA-style cards that may join only when a third card shows both of two required symbols. Discuss how the joining rules determine the final shape.
+2. **Neighbour relay (inspired by item 2):** Draw a maze on paper and place tokens for robots. Mark the target with 0. Each neighbouring square writes down the lowest neighbouring number plus one, passing the message along. Trace the decreasing numbers back to the target. Optionally, add a blocked corridor and see how the numbers change.
+3. **Slanted strips (inspired by item 5):** Draw parallel lines across one pre-cut paper strip at right angles to its length and across another strip at a slant. Fold or roll each strip and compare the resulting shapes. Repeat with narrow and wide strips. This is only a geometric analogy.
+4. **In step or out of step (inspired by items 6, 7 and 8):** Students hold red and blue cards and switch cards every second. Try a rule where each student copies most neighbours, then a rule where each tries to differ from neighbours. Compare staying in place with slowly changing seats. For crosstalk, run a card-matching game with exact partners, then allow a few extra matches, and time how long teams take to build the target pattern.
+
+## Key idea of the day
+
+Many kinds of structures can assemble in a controlled way when the design rules are stored in the parts themselves and in their surroundings: shape, stickiness and local messages decide which structures form, how they move and whether they can rebuild. Adding or changing one local rule, such as a flexible tail, a slightly slanted molecular packing, or a relayed signal between neighbours, can change the behaviour of the whole assembly. These finds are mostly lab-scale experiments, theory, or simulations, and real-world applications are still early.

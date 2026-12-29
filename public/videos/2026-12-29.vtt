@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.429
+Welcome to today's Self-Assembly Lab quick lesson.
+
+2
+00:00:03.709 --> 00:00:07.294
+We'll look at robots that rebuild themselves, swarms that work
+
+3
+00:00:07.294 --> 00:00:10.301
+together, and tiny parts that find their own places.
+
+4
+00:00:10.581 --> 00:00:12.053
+I'll ask four questions.
+
+5
+00:00:12.333 --> 00:00:15.128
+After each one, pause and think before I explain.
+
+6
+00:00:16.508 --> 00:00:17.596
+First question.
+
+7
+00:00:17.876 --> 00:00:20.756
+Could a robot rebuild itself after falling apart?
+
+8
+00:00:21.736 --> 00:00:26.736
+[Pause and think — 5 seconds]
+
+9
+00:00:27.136 --> 00:00:29.312
+In one laboratory experiment, yes.
+
+10
+00:00:29.592 --> 00:00:33.240
+Seven millimeter magnetic modules gather into flat patterns.
+
+11
+00:00:33.520 --> 00:00:37.977
+Changes in temperature then fold those patterns into three dimensional
+
+12
+00:00:37.977 --> 00:00:41.797
+robots, shaped like crayfish, spiders, scorpions, or geckos.
+
+13
+00:00:42.077 --> 00:00:45.418
+If a robot breaks apart, heating flattens its modules,
+
+14
+00:00:45.418 --> 00:00:47.645
+and the next cycle reassembles them.
+
+15
+00:00:47.925 --> 00:00:52.811
+The system works in water and relies on external magnets and temperature controls.
+
+16
+00:00:54.191 --> 00:00:55.321
+Second question.
+
+17
+00:00:55.601 --> 00:00:59.569
+How can a swarm of robots steer a payload through a maze without a leader?
+
+18
+00:01:00.549 --> 00:01:05.549
+[Pause and think — 5 seconds]
+
+19
+00:01:05.949 --> 00:01:07.229
+Look at these robots.
+
+20
+00:01:07.509 --> 00:01:10.135
+Their physical shape determines whether they turn
+
+21
+00:01:10.135 --> 00:01:12.224
+away from a boundary or push toward it.
+
+22
+00:01:12.504 --> 00:01:17.091
+The design lets groups push a payload together, but the direction starts out random.
+
+23
+00:01:17.371 --> 00:01:20.205
+In the picture, you can see two robot designs and
+
+24
+00:01:20.205 --> 00:01:22.981
+physical tests with different numbers of robots.
+
+25
+00:01:24.361 --> 00:01:26.879
+The direction comes from simple communication.
+
+26
+00:01:27.159 --> 00:01:29.883
+Neighboring robots pass scores to one another, and
+
+27
+00:01:29.883 --> 00:01:32.172
+that guides the payload toward the target.
+
+28
+00:01:32.452 --> 00:01:36.335
+The researchers showed cooperative transport with physical robots.
+
+29
+00:01:36.615 --> 00:01:41.841
+They used simulations to test how the swarm handles larger mazes and changing walls.
+
+30
+00:01:43.221 --> 00:01:44.331
+Third question.
+
+31
+00:01:44.611 --> 00:01:48.280
+Does every microscopic light chip have to be placed one by one?
+
+32
+00:01:49.260 --> 00:01:54.260
+[Pause and think — 5 seconds]
+
+33
+00:01:54.660 --> 00:01:55.833
+Not necessarily.
+
+34
+00:01:56.113 --> 00:01:59.409
+Researchers carried microscopic light emitting diodes
+
+35
+00:01:59.409 --> 00:02:01.959
+in a fluid to an array of prepared sites.
+
+36
+00:02:02.239 --> 00:02:06.313
+The chips attached, aligned themselves, and formed electrical connections.
+
+37
+00:02:06.593 --> 00:02:09.404
+The team reported assembling more than twelve thousand
+
+38
+00:02:09.404 --> 00:02:11.799
+chips per minute, and built a working display.
+
+39
+00:02:12.079 --> 00:02:16.952
+But the process needs carefully controlled conditions, including acid and molten
+
+40
+00:02:16.952 --> 00:02:21.337
+solder, so this is a specialized laboratory and manufacturing technique.
+
+41
+00:02:22.717 --> 00:02:23.805
+Last question.
+
+42
+00:02:24.085 --> 00:02:26.453
+What do these different examples have in common?
+
+43
+00:02:27.433 --> 00:02:32.433
+[Pause and think — 5 seconds]
+
+44
+00:02:32.833 --> 00:02:37.185
+In each case, the design rules are built into the parts and their surroundings.
+
+45
+00:02:37.465 --> 00:02:40.425
+Shape, stickiness, and local messages help decide
+
+46
+00:02:40.425 --> 00:02:42.841
+which structures form and how they move.
+
+47
+00:02:43.121 --> 00:02:47.324
+Changing one local rule can change the behavior of the whole assembly.
+
+48
+00:02:47.604 --> 00:02:52.397
+For example, DNA tiles in another study stay separate until they recognize
+
+49
+00:02:52.397 --> 00:02:56.607
+two markers on a tumor cell, and then join into a larger network.
+
+50
+00:02:57.987 --> 00:03:00.941
+For a classroom activity, make large paper cards
+
+51
+00:03:00.941 --> 00:03:03.341
+that join only when their colors match.
+
+52
+00:03:03.621 --> 00:03:07.184
+Build a flat pattern and fold it into a three dimensional shape.
+
+53
+00:03:07.464 --> 00:03:10.237
+Then change the joining rule and see what happens.
+
+54
+00:03:10.517 --> 00:03:14.966
+Remember, today's finds are mostly lab-scale experiments, theory,
+
+55
+00:03:14.966 --> 00:03:19.072
+or simulations, and real-world applications are still early.
