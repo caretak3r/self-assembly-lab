@@ -4,6 +4,7 @@ import math, os, random
 OUT = os.path.join(os.path.dirname(__file__), '..', 'public', 'images', 'latest')
 # icon kinds: cluster, lattice, network, swarm, droplet, chain, curve, fold, rotor, layers
 SPEC = {
+ '2026-12-30': [('lattice','Patchy ellipsoids','directional sticking','bent pairs and patterns'),('droplet','Active particles in a droplet','pushing + alignment','moving soft droplet'),('swarm','Self-moving particles','alignment + attraction','flock with wobbly boundary')],
  '2026-12-29': [('fold','Magnetic modules','fields + heating','rebuilding 3D robots'),('swarm','Robot swarm','shape + messages','guided payload'),('lattice','Microscopic LEDs','fluidic assembly','aligned light chips')],
  '2026-09-16': [('cluster','Nanocubes','depletion + shape','surface arrays'),('lattice','Colloids','corrugated surface','guided crystals'),('swarm','Robots','continuous tweaks','covering structures')],
  '2026-09-17': [('layers','Capsid proteins','molecular imaging','virus-like particle'),('network','DNA nanostars','membrane packing','tuned dynamics'),('cluster','Hard + soft grains','shaking','self-organised mix')],

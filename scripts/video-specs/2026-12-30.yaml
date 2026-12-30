@@ -1,0 +1,94 @@
+date: 2026-12-30
+title: Sticky patches, active droplets, and wobbly flocks
+beats:
+  - slide: title
+    heading: How do local rules shape a whole group?
+    sub: A quick lesson from the December 30 self-assembly digest
+    say: Welcome to today's Self-Assembly Lab quick lesson. We'll look at particles
+      that build larger patterns, particles that move a droplet from the inside,
+      and flocks that wobble as they travel. I'll ask four questions. After each
+      one, pause and think before I explain.
+  - slide: question
+    q: Can the position of a few sticky patches change a large structure?
+    say: First question. Can the position of a few sticky patches change a large
+      structure?
+    pause: 5
+  - slide: answer
+    heading: Sticky patches form bent pairs
+    bullets:
+      - Elongated particles first join into bent pairs
+      - Patch placement controls how much each pair bends
+      - Pairs then assemble into larger ordered patterns
+    say: Yes, at least in computer simulations. Elongated particles with sticky
+      patches first join into pairs. The angle of those patches controls how
+      much each pair bends. The pairs then organize into larger patterns, such
+      as aligned groups, wavy layers, or star-shaped clusters. In three
+      dimensions, how closely the particles are packed also changes the result.
+  - slide: question
+    q: How could a soft droplet move because of particles inside it?
+    say: Second question. How could a soft droplet move because of particles inside
+      it?
+    pause: 5
+  - slide: diagram
+    heading: Particles inside can change a droplet
+    image: images/latest/2026-12-30-active-droplet.png
+    caption: Diaz, Calero and Pagonabarraga, arXiv:2612.47090, CC BY 4.0
+    say: These snapshots show simulated droplets in red, with self-moving particles
+      in white. The particles push on the soft boundary and can change the
+      droplet's shape. As the particles become more active, reading from left to
+      right, the droplet on the far right stretches into a long shape.
+  - slide: answer
+    heading: Aligning inside particles drives the droplet
+    bullets:
+      - Active particles make the droplet wander more
+      - Particles that align can propel the whole droplet
+      - Active particles can also deform or break a droplet
+    say: Even when the particles do not move together, they make the droplet wander
+      more. When the particles tend to align with one another, they can drive
+      the whole droplet forward for a while. The model leaves out fluid flows
+      caused by the particles. Active particles can also deform a droplet or
+      even break it.
+  - slide: question
+    q: What keeps a moving flock together without walls?
+    say: Third question. What keeps a moving flock together without any walls around
+      it?
+    pause: 5
+  - slide: answer
+    heading: Alignment and attraction hold a flock together
+    bullets:
+      - Each particle matches the direction of its neighbors
+      - Particles turn toward neighbors that drift farther away
+      - Large simulated flocks wobble as they travel
+    say: Each particle follows local rules. It turns to match the direction of
+      nearby particles, and it turns toward neighbors as they get farther apart.
+      In the model, large flocks have a distinct boundary and wobble back and
+      forth in shape, somewhat like a liquid droplet. The flock's size, the
+      speed of its particles, and how well their directions agree are related to
+      the timing of that wobble.
+  - slide: question
+    q: What do these three examples have in common?
+    say: Last question. What do these three examples have in common?
+    pause: 5
+  - slide: answer
+    heading: Local rules shape the whole assembly
+    bullets:
+      - Where parts stick together determines how they pair
+      - Alignment among moving parts can propel a droplet
+      - Alignment and attraction can hold a flock together
+    say: In each case, local rules between simple parts shape the behavior of the
+      whole assembly. Where parts stick together determines how they pair and
+      pack into larger patterns. Alignment and attraction between moving parts
+      can propel a soft droplet or hold a flock together, even while its
+      boundary changes.
+  - slide: recap
+    heading: Try it with paper arrows
+    bullets:
+      - Move paper arrow tokens across a table
+      - Follow rules for matching neighbors and staying close
+      - Today's finds are theory and simulations only
+    say: For a classroom activity, draw arrows on small paper tokens and arrange
+      them in a loose group. Each round, turn every token to roughly match its
+      neighbors and move it one step. If a token drifts away, turn it back
+      toward the group. Sketch the outline and see how it changes. Remember,
+      today's finds are theory and computer simulations only, and real-world
+      applications are still early.

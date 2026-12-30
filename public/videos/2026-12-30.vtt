@@ -1,0 +1,205 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.429
+Welcome to today's Self-Assembly Lab quick lesson.
+
+2
+00:00:03.709 --> 00:00:07.741
+We'll look at particles that build larger patterns, particles that move
+
+3
+00:00:07.741 --> 00:00:11.432
+a droplet from the inside, and flocks that wobble as they travel.
+
+4
+00:00:11.712 --> 00:00:13.184
+I'll ask four questions.
+
+5
+00:00:13.464 --> 00:00:16.259
+After each one, pause and think before I explain.
+
+6
+00:00:17.639 --> 00:00:18.727
+First question.
+
+7
+00:00:19.007 --> 00:00:22.676
+Can the position of a few sticky patches change a large structure?
+
+8
+00:00:23.656 --> 00:00:28.656
+[Pause and think — 5 seconds]
+
+9
+00:00:29.056 --> 00:00:31.403
+Yes, at least in computer simulations.
+
+10
+00:00:31.683 --> 00:00:35.587
+Elongated particles with sticky patches first join into pairs.
+
+11
+00:00:35.867 --> 00:00:39.387
+The angle of those patches controls how much each pair bends.
+
+12
+00:00:39.667 --> 00:00:43.497
+The pairs then organize into larger patterns, such as aligned
+
+13
+00:00:43.497 --> 00:00:46.323
+groups, wavy layers, or star-shaped clusters.
+
+14
+00:00:46.603 --> 00:00:51.467
+In three dimensions, how closely the particles are packed also changes the result.
+
+15
+00:00:52.847 --> 00:00:53.977
+Second question.
+
+16
+00:00:54.257 --> 00:00:57.713
+How could a soft droplet move because of particles inside it?
+
+17
+00:00:58.693 --> 00:01:03.693
+[Pause and think — 5 seconds]
+
+18
+00:01:04.093 --> 00:01:09.171
+These snapshots show simulated droplets in red, with self-moving particles in white.
+
+19
+00:01:09.451 --> 00:01:13.461
+The particles push on the soft boundary and can change the droplet's shape.
+
+20
+00:01:13.741 --> 00:01:17.521
+As the particles become more active, reading from left to right,
+
+21
+00:01:17.521 --> 00:01:20.888
+the droplet on the far right stretches into a long shape.
+
+22
+00:01:22.268 --> 00:01:26.492
+Even when the particles do not move together, they make the droplet wander more.
+
+23
+00:01:26.772 --> 00:01:29.631
+When the particles tend to align with one another, they
+
+24
+00:01:29.631 --> 00:01:32.127
+can drive the whole droplet forward for a while.
+
+25
+00:01:32.407 --> 00:01:35.585
+The model leaves out fluid flows caused by the particles.
+
+26
+00:01:35.865 --> 00:01:39.727
+Active particles can also deform a droplet or even break it.
+
+27
+00:01:41.107 --> 00:01:42.216
+Third question.
+
+28
+00:01:42.496 --> 00:01:45.632
+What keeps a moving flock together without any walls around it?
+
+29
+00:01:46.612 --> 00:01:51.612
+[Pause and think — 5 seconds]
+
+30
+00:01:52.012 --> 00:01:54.124
+Each particle follows local rules.
+
+31
+00:01:54.404 --> 00:01:57.612
+It turns to match the direction of nearby particles, and
+
+32
+00:01:57.612 --> 00:02:00.591
+it turns toward neighbors as they get farther apart.
+
+33
+00:02:00.871 --> 00:02:04.469
+In the model, large flocks have a distinct boundary and wobble
+
+34
+00:02:04.469 --> 00:02:07.719
+back and forth in shape, somewhat like a liquid droplet.
+
+35
+00:02:07.999 --> 00:02:11.557
+The flock's size, the speed of its particles, and how well their
+
+36
+00:02:11.557 --> 00:02:14.783
+directions agree are related to the timing of that wobble.
+
+37
+00:02:16.163 --> 00:02:17.251
+Last question.
+
+38
+00:02:17.531 --> 00:02:19.792
+What do these three examples have in common?
+
+39
+00:02:20.772 --> 00:02:25.772
+[Pause and think — 5 seconds]
+
+40
+00:02:26.172 --> 00:02:28.981
+In each case, local rules between simple parts
+
+41
+00:02:28.981 --> 00:02:31.484
+shape the behavior of the whole assembly.
+
+42
+00:02:31.764 --> 00:02:36.159
+Where parts stick together determines how they pair and pack into larger patterns.
+
+43
+00:02:36.439 --> 00:02:40.854
+Alignment and attraction between moving parts can propel a soft droplet
+
+44
+00:02:40.854 --> 00:02:44.460
+or hold a flock together, even while its boundary changes.
+
+45
+00:02:45.840 --> 00:02:49.049
+For a classroom activity, draw arrows on small paper
+
+46
+00:02:49.049 --> 00:02:51.579
+tokens and arrange them in a loose group.
+
+47
+00:02:51.859 --> 00:02:56.680
+Each round, turn every token to roughly match its neighbors and move it one step.
+
+48
+00:02:56.960 --> 00:02:59.968
+If a token drifts away, turn it back toward the group.
+
+49
+00:03:00.248 --> 00:03:02.616
+Sketch the outline and see how it changes.
+
+50
+00:03:02.896 --> 00:03:06.672
+Remember, today's finds are theory and computer simulations
+
+51
+00:03:06.672 --> 00:03:09.872
+only, and real-world applications are still early.

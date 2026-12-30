@@ -1,0 +1,119 @@
+# Digest — 2026-12-30
+
+*Curated America/New_York (ET). Verified via the arXiv daily listing pages, arXiv abstract pages, HTML papers and PDF, and Crossref. All source links returned the corresponding paper.*  
+*Focus: new items announced on 2026-12-30, since the 2026-12-29 digest. Items covered earlier are not repeated. Holiday-week listings were sparse; the three finds are arXiv preprints submitted on 2026-12-29 and newly announced today. Summaries are based on abstracts and selected figure captions.*
+
+<Callout type="warning">
+Frame these as **frontier progress**, not finished technology. These finds are mostly lab-scale experiments, theory, or simulations, and real-world applications are still early.
+</Callout>
+
+## Watch: today's quick lesson (3:11)
+
+<video controls preload="metadata" playsInline poster="/self-assembly-lab/videos/2026-12-30-poster.png" style={{width: "100%", borderRadius: 8, background: "#0d1117"}}>
+  <source src="https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2026-12-30.mp4" type="video/mp4" />
+  <track kind="captions" src="/self-assembly-lab/videos/2026-12-30.vtt" srcLang="en" label="English" default />
+</video>
+
+Captions are on by default (CC button to toggle). If the video won't play inline, [download the MP4](https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2026-12-30.mp4) (2.2 MB).
+
+## At a glance
+
+```mermaid
+flowchart LR
+  A[Local rules and collective behavior] --> B[Patchy particles]
+  B --> B2[Sticky patches form bent pairs that assemble into larger patterns]
+  A --> C[Active droplets]
+  C --> C2[Aligned particles inside a droplet push the whole droplet forward]
+  A --> D[Moving flocks]
+  D --> D2[Alignment and attraction keep a flock together as its shape wobbles]
+```
+
+*Diagram: original illustration of this digest's key ideas (not from the papers).*
+
+## Highlights
+
+### 1. Hierarchical Self-Assembly of Patchy Ellipsoids into Bent-Core Liquid Crystalline Mesophases in Two and Three Dimensions
+- **Authors:** Anuj Kumar Singh, Arunkumar Bupathy, Gerhard Kahl, Varsha Banerjee
+- **Date / venue:** arXiv preprint, submitted 2026-12-29, announced 2026-12-30 (cond-mat.soft), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.46104
+- **In one sentence:** In computer simulations, elongated particles with a few sticky patches first join into bent pairs, and those pairs then organize into larger ordered patterns.
+- **Tidbits:**
+  - The researchers used molecular dynamics simulations in two and three dimensions. The angle of the patches on each elongated particle controls how much the resulting pair bends.
+  - In two dimensions, changing the patch placement and how far the attraction between patches reaches produces different arrangements, including aligned particles, wavy layers, and star-shaped clusters.
+  - In three dimensions, density matters. At the lower density studied, the pairs form cylindrical aggregates and, for one patch angle, a twisted structure that differs from its mirror image. At the higher density, they form flat slabs with a mixture of twisted and bending structures.
+- **Why a beginner should care:** Where two building blocks stick together can influence not only the first pair, but also the shape of a much larger structure.
+- **Caveat:** Molecular dynamics simulations of simplified model particles; the paper does not demonstrate these structures in a manufactured material.
+
+<PubImg
+  src="/images/latest/2026-12-30-patchy-ellipsoids.png"
+  alt="Two colorful maps of simulated states above four snapshots of elongated particles arranged as aligned groups, wavy groups, zigzag layers, and star-shaped clusters."
+  caption="Figure 2 from the paper: two-dimensional simulations of bent pairs for different patch placements and interaction ranges. The lower panels show aligned particles, wavy arrangements, zigzag layers, and a fluid of star-shaped clusters and pairs."
+  credit="Singh, Bupathy, Kahl and Banerjee, arXiv:2612.46104, CC BY 4.0; resized"
+  width={1200}
+  height={743}
+/>
+
+### 2. Transport of a droplet enclosing active particles
+- **Authors:** Javier Diaz, Carles Calero, Ignacio Pagonabarraga
+- **Date / venue:** arXiv preprint, submitted 2026-12-29, announced 2026-12-30 (cond-mat.soft), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.47090
+- **In one sentence:** Simulations show that self-moving particles trapped inside a droplet can push on its soft boundary, and aligning their directions can drive the whole droplet forward.
+- **Tidbits:**
+  - Active particles are particles that move using their own energy. The authors model particles enclosed by a droplet and leave out fluid flows caused by the particles.
+  - Even when the particles do not move together in one direction, their activity makes the droplet wander more. Theory and numerical results agree on this increase.
+  - When the particles tend to align with one another, the droplet moves persistently in one direction for a while before its direction changes. The authors derive predictions for this motion from the enclosed particles without fitted parameters.
+- **Why a beginner should care:** A soft container does not have to have its own motor: forces from the moving parts inside it can change its shape and move the whole container.
+- **Caveat:** Theory and simulations without explicit hydrodynamic flows. Enclosed active particles can deform a droplet or even break it.
+
+<PubImg
+  src="/images/latest/2026-12-30-active-droplet.png"
+  alt="Three simulation snapshots on a blue background: a small round red droplet, a larger round red droplet, and a long stretched red droplet, each containing white particles."
+  caption="Figure 2 from the paper: simulated droplets, shown in red, containing active particles, shown in white. From left to right the particles are increasingly active, and the droplet in the last panel is strongly stretched."
+  credit="Diaz, Calero and Pagonabarraga, arXiv:2612.47090, CC BY 4.0; panels combined, cropped, and labeled"
+  width={1500}
+  height={585}
+/>
+
+### 3. Theory of Finite Vicsek Flocks: Underdamped Shape Oscillations and Boundary Fluctuations
+- **Authors:** Martino Brambati, Giovanni Baj, Francesco Ginelli
+- **Date / venue:** arXiv preprint, submitted 2026-12-29, announced 2026-12-30 (cond-mat.soft), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.45741
+- **In one sentence:** A mathematical model shows that a moving flock can have a distinct boundary and wobble back and forth in shape, somewhat like a liquid droplet.
+- **Tidbits:**
+  - In this version of the Vicsek flocking model, each self-moving particle turns to match the direction of nearby particles. It also turns toward neighbours, and this turning becomes stronger as the distance between them grows.
+  - Even though the individual particles are modeled without inertia, large flocks repeatedly stretch and change shape, with the wobbling gradually fading. Their forward motion turns the attraction into a force that brings the shape back.
+  - The authors relate flock size to the time scale of these oscillations through the particles' speed and how well their directions agree. The flock boundary fluctuates differently from that of an ordinary equilibrium droplet, and numerical simulations support both predictions.
+- **Why a beginner should care:** A group can behave like a single soft object without any walls holding it together, purely through rules that each member follows.
+- **Caveat:** Theory and numerical simulations of a simplified flock model; it is not a direct measurement of birds or a demonstration with robot swarms.
+
+<PubImg
+  src="/images/latest/2026-12-30-finite-flocks.png"
+  alt="Snapshot of a cohesive simulated flock outlined in green with a red direction arrow, alongside three graphs describing particle spacing, changing flock shape, and boundary fluctuations."
+  caption="Figure 1 from the paper: a simulated flock of 5,000 particles with its boundary outlined in green and its average direction marked by a red arrow. The other panels describe the spacing between particles, changes in the flock's shape over time, and fluctuations of its boundary."
+  credit="Brambati, Baj and Ginelli, arXiv:2612.45741, CC BY 4.0; cropped from the PDF"
+  width={947}
+  height={912}
+/>
+
+## Concept sketch
+
+<PubImg
+  src="/images/latest/2026-12-30-top-finds.svg"
+  alt="Three illustrated panels summarizing patchy particles forming bent pairs, active particles moving a droplet, and self-moving particles forming a cohesive flock."
+  caption="Original illustration of the top three finds: the starting parts, what drives them, and the resulting structure. This is a schematic, not data from the papers."
+  credit="Original illustration by Self-Assembly Lab"
+  width={900}
+  height={330}
+/>
+
+---
+
+## Safe classroom / discussion follow-ons
+
+1. **Joining spots on ovals (inspired by item 1):** Draw large ovals on pre-cut paper cards and mark joining spots with reusable hook-and-loop tape. Join cards end to end to make straight pairs, then move the joining spots so the cards form bent pairs. Arrange many pairs on a flat table, then try stacking them in three dimensions. Compare the larger patterns.
+2. **Pushing from the inside (inspired by item 2):** Place a ring of large paper cards on a table to represent a soft boundary, and put several arrow tokens inside. Move the arrows in different directions and shift each boundary card they meet. Then point all the arrows the same way and shift the boundary cards together. Discuss what changes when the individuals agree on a direction. This is only an analogy.
+3. **A wobbly paper flock (inspired by item 3):** Draw arrows on small paper tokens and arrange them in a loose group on a table. Each round, turn every token to roughly match its neighbours and move it one step; if it is drifting away, turn it back toward the group. Sketch the group's outline every few rounds and compare the shapes.
+
+## Key idea of the day
+
+Local rules between simple parts shape the behaviour of a whole assembly. Where parts stick together determines how they pair and pack into larger patterns, while alignment and attraction between moving parts can propel a soft droplet or hold a flock together with a changing boundary. Today's three finds are theory and computer simulations only. More generally, most work in this field is lab-scale or simulation, and real-world applications are still early.
