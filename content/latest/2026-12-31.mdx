@@ -1,0 +1,119 @@
+# Digest — 2026-12-31
+
+*Curated America/New_York (ET). Verified via the arXiv daily listing pages, arXiv abstract pages, HTML papers and PDFs; Crossref and Nature journal feeds were also checked. All source links below returned the corresponding paper.*  
+*Focus: new items announced on 2026-12-31, since the 2026-12-30 digest. Items covered earlier are not repeated. Holiday-week listings were sparse; the three finds are arXiv preprints submitted on 2026-12-29 or 2026-12-30 and newly announced today. Summaries are based on abstracts, selected paper text and figure captions.*
+
+<Callout type="warning">
+Frame these as **frontier progress**, not finished technology. These finds are mostly lab-scale experiments, theory, or simulations, and real-world applications are still early.
+</Callout>
+
+## Watch: today's quick lesson (3:24)
+
+<video controls preload="metadata" playsInline poster="/self-assembly-lab/videos/2026-12-31-poster.png" style={{width: "100%", borderRadius: 8, background: "#0d1117"}}>
+  <source src="https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2026-12-31.mp4" type="video/mp4" />
+  <track kind="captions" src="/self-assembly-lab/videos/2026-12-31.vtt" srcLang="en" label="English" default />
+</video>
+
+Captions are on by default (CC button to toggle). If the video won't play inline, [download the MP4](https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2026-12-31.mp4) (2.5 MB).
+
+## At a glance
+
+```mermaid
+flowchart LR
+  A[Useful patterns without perfect order] --> B[Polymer micelles]
+  B --> B2[Solution conditions set how ordered a thin film becomes]
+  A --> C[Disordered colloidal spheres]
+  C --> C2[Sparse arrangements can produce vivid color in simulations]
+  A --> D[Mixed microswimmers]
+  D --> D2[Two kinds of swimmers can align better together in simulations]
+```
+
+*Diagram: original illustration of this digest's key ideas (not from the papers).*
+
+## Highlights
+
+### 1. Controlling disorder in monolayers of self-assembled block copolymer micelles
+- **Authors:** Arash Pirouz, Ioannis Papakonstantinou, Martyna Michalska
+- **Date / venue:** arXiv preprint, submitted 2026-12-30, announced 2026-12-31 (cond-mat.soft), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.48199
+- **In one sentence:** In laboratory experiments, changing the temperature and concentration of a polymer solution changed how neatly tiny clusters packed together in a single-layer film.
+- **Tidbits:**
+  - The researchers used one kind of polymer made of two joined blocks, which gathers into tiny clusters called micelles in a solvent. Dissolving the same polymer at different temperatures changed the clusters' mean radii between 27 and 49 nanometers and changed how similar their sizes were.
+  - The polymer concentration changed how many clusters ended up on each area of the surface. Spreading the cooled solution across a spinning surface produced a single layer, with typical spacing between clusters of 86 to 247 nanometers.
+  - The resulting patterns ranged from irregular, glass-like packing to patterns whose order extended over about eight spacings. Six of the nine conditions tested suppressed variations in density over large areas, a property the authors describe as consistent with a form of hyperuniformity.
+- **Why a beginner should care:** A useful pattern does not have to be a perfect crystal. The degree of order can itself be a design choice, adjusted without changing the polymer.
+- **Caveat:** A laboratory study using one polymer in an organic solvent. It establishes a way to control and measure order; how each pattern changes the function of a surface still needs systematic study.
+
+<PubImg
+  src="/images/latest/2026-12-31-micelles.png"
+  alt="Nine gray microscope images of dotted micelle films in a three-by-three grid, above two bar charts of micelle density and surface coverage."
+  caption="Figure 2 from the paper: electron microscope images of micelle films made at three concentrations (columns) and three dissolution temperatures (rows), with graphs showing how many micelles covered each area and the fraction of surface they covered."
+  credit="Pirouz, Papakonstantinou and Michalska, arXiv:2612.48199, CC BY 4.0; extracted from the PDF"
+  width={1171}
+  height={1300}
+/>
+
+### 2. Sparse photonic glasses rival the colour saturation of opals without iridescence
+- **Authors:** Ullrich Steiner
+- **Date / venue:** arXiv preprint, submitted 2026-12-30, announced 2026-12-31 (physics.optics, cross-listed in cond-mat.soft), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.48227
+- **In one sentence:** Computer simulations predict that loosely packed, disordered spheres can produce vivid color that stays the same when viewed from different angles.
+- **Tidbits:**
+  - Photonic glasses are disordered groups of spheres that get their color from the way their structure interacts with light. This differs from the changing rainbow colors associated with many opals.
+  - In the simulations, blue color was most vivid when the spheres occupied about 30 percent of the volume, well below the density of tightly packed spheres. The calculated color strength, or chroma, was 63, compared with about 35 for the blue scales of the beetle used as a benchmark.
+  - The proposed way to preserve such a structure is to activate small, oppositely charged partner particles that bridge the larger spheres. In the model, this worked with the larger spheres occupying 45 percent of the volume. Making the spheres larger and adding light absorbers inside them gave simulated green and red colors.
+- **Why a beginner should care:** Packing particles more tightly is not always better. Leaving carefully maintained space between disordered particles can change how a material looks.
+- **Caveat:** The author states that no experiments were done in this work and that experimental verification is in progress. The process of locking the particles in place and drying them still needs to be checked experimentally; the paper also discloses that an AI system carried out much of the coding, simulation and drafting under the author's direction.
+
+<PubImg
+  src="/images/latest/2026-12-31-photonic-glasses.png"
+  alt="Four simulated cubes of purple, blue, gray, and green spheres arranged differently, above a graph comparing their structure."
+  caption="Figure 2 from the paper: simulated blocks of four arrangements of spheres, including a sparse frozen charged liquid and a liquid held in place by partner particles, with a graph comparing their spatial arrangements."
+  credit="Ullrich Steiner, arXiv:2612.48227, CC BY 4.0; rendered from the arXiv source figure"
+  width={1028}
+  height={1323}
+/>
+
+### 3. Non-monotonic polar order and density-fluctuation suppression in hydrodynamic pusher-puller mixtures
+- **Authors:** Z.Z. Lara-Chavero, I. Pagonabarraga, F. Alarcón
+- **Date / venue:** arXiv preprint, submitted 2026-12-29, announced 2026-12-31 (cond-mat.soft), CC BY-SA 4.0
+- **Link:** https://arxiv.org/abs/2612.47434
+- **In one sentence:** In computer simulations, mixing two kinds of microscopic swimmers that move the surrounding fluid in different ways sometimes made the group point in the same direction more strongly than either kind did alone.
+- **Tidbits:**
+  - The model contains pushers and pullers, two types of swimmers distinguished by the opposite fluid flows they create. The researchers simulated both three-dimensional mixtures and thin, nearly two-dimensional layers.
+  - At a moderate strength of these flows, some mixtures showed stronger alignment than a group made entirely of either type. Gradually increasing the share of pushers therefore did not simply increase or decrease the alignment throughout.
+  - The most strongly aligned mixtures were not the ones with the largest variations in density. The range of mixtures with enhanced alignment became narrower when more swimmers were packed into the same space.
+- **Why a beginner should care:** A mixed group can behave differently from what you would predict by averaging its parts, because the surrounding fluid carries interactions between the individuals.
+- **Caveat:** Simulations of simplified spherical swimmers, all using the same simulation box size. The authors discuss a possible role for the suppression of dense groups rich in pullers, but they say a direct test of this mechanism remains open.
+
+<PubImg
+  src="/images/latest/2026-12-31-mixed-swimmers.svg"
+  alt="Three illustrated panels show red pusher circles, green puller circles, and a mixed group with arrows mostly pointing to the right."
+  caption="Original illustration of two types of model swimmers, pushers in red and pullers in green, shown separately and as a mixture whose arrows point mostly in the same direction. This is a simplified schematic, not data from the paper."
+  credit="Original illustration by Self-Assembly Lab"
+  width={1000}
+  height={440}
+/>
+
+## Concept sketch
+
+<PubImg
+  src="/images/latest/2026-12-31-top-finds.svg"
+  alt="Three illustrated panels summarizing polymer micelles forming films, colloidal spheres producing color, and mixed swimmers aligning."
+  caption="Original illustration of the top three finds: the starting parts, what drives them, and the resulting structure. This is a schematic, not data from the papers."
+  credit="Original illustration by Self-Assembly Lab"
+  width={900}
+  height={330}
+/>
+
+---
+
+## Safe classroom / discussion follow-ons
+
+1. **Drawing dots with different patterns (inspired by item 1):** On three sheets of paper, draw about thirty large dots. Make the first sheet a regular grid, draw the second by keeping every new dot a minimum finger-width away from existing dots, and let the third include clumps and gaps. Divide each sheet into equal boxes and count the dots in each box. Discuss how an arrangement can be spread out evenly without forming a perfect grid. Do not attempt the paper's solvent process.
+2. **Spacing between circles (inspired by item 2):** Use twelve large cardboard circles on a tray. Arrange them first in a loose but evenly spread pattern, then in a tightly packed group. Place narrow paper strips between some of the loose circles to stand for bridges. Discuss how the bridges could preserve the spacing. This models the arrangement only; the cardboard circles do not reproduce structural color.
+3. **Mixing two kinds of arrow cards (inspired by item 3):** Give students large red and green paper cards with arrows drawn on them, and place the cards on a table. Make groups of only red cards, only green cards, and a mixture. Assign each group a simple turning rule on paper and compare how many arrows point in the same direction after a few rounds. Discuss why a mixture might not follow the average of the two groups. This is a discussion model, not a simulation of fluid flow.
+
+## Key idea of the day
+
+A group's overall pattern depends on the sizes, spacing, and mixture of its parts, and useful organization does not require perfect order. Preparing polymer clusters in solution changes how a thin film packs, spacing among disordered spheres can change their color, and mixing two kinds of swimmers can strengthen collective alignment. The first find is a lab-scale experiment, while the other two are computer simulations. Real-world applications are still early.

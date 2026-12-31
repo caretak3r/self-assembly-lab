@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.429
+Welcome to today's Self-Assembly Lab quick lesson.
+
+2
+00:00:03.709 --> 00:00:08.204
+We'll look at tiny polymer clusters that form thin films, disordered spheres
+
+3
+00:00:08.204 --> 00:00:12.285
+that could produce vivid color, and mixtures of microscopic swimmers.
+
+4
+00:00:12.565 --> 00:00:14.037
+I'll ask four questions.
+
+5
+00:00:14.317 --> 00:00:17.112
+After each one, pause and think before I explain.
+
+6
+00:00:18.492 --> 00:00:19.580
+First question.
+
+7
+00:00:19.860 --> 00:00:23.209
+Can the same polymer make films with different degrees of order?
+
+8
+00:00:24.189 --> 00:00:29.189
+[Pause and think — 5 seconds]
+
+9
+00:00:29.589 --> 00:00:30.315
+Yes.
+
+10
+00:00:30.595 --> 00:00:34.411
+In laboratory experiments, researchers used a single polymer
+
+11
+00:00:34.411 --> 00:00:37.464
+that gathers into tiny clusters called micelles.
+
+12
+00:00:37.744 --> 00:00:42.155
+The temperature at which they dissolved the polymer changed the size of those
+
+13
+00:00:42.155 --> 00:00:46.853
+clusters, and the concentration changed how many clusters ended up on the surface.
+
+14
+00:00:47.133 --> 00:00:51.079
+The resulting single-layer films ranged from irregular packing
+
+15
+00:00:51.079 --> 00:00:54.771
+to patterns with order extending across several neighbors.
+
+16
+00:00:56.151 --> 00:00:57.281
+Second question.
+
+17
+00:00:57.561 --> 00:01:00.292
+Must spheres be packed tightly to make vivid color?
+
+18
+00:01:01.272 --> 00:01:06.272
+[Pause and think — 5 seconds]
+
+19
+00:01:06.672 --> 00:01:09.851
+These pictures show four simulated arrangements of spheres.
+
+20
+00:01:10.131 --> 00:01:12.877
+Disordered groups of spheres can get their color from
+
+21
+00:01:12.877 --> 00:01:15.208
+the way their structure interacts with light.
+
+22
+00:01:15.488 --> 00:01:19.754
+The upper left block is a loosely packed arrangement, and the upper right
+
+23
+00:01:19.754 --> 00:01:23.552
+block is an arrangement held in place by small partner particles.
+
+24
+00:01:24.932 --> 00:01:25.913
+Not always.
+
+25
+00:01:26.193 --> 00:01:29.697
+In computer simulations, blue color was most vivid when the
+
+26
+00:01:29.697 --> 00:01:32.785
+spheres occupied about thirty percent of the volume.
+
+27
+00:01:33.065 --> 00:01:35.630
+Disordered spheres can produce color that stays
+
+28
+00:01:35.630 --> 00:01:37.759
+the same from different viewing angles.
+
+29
+00:01:38.039 --> 00:01:41.936
+The proposed design uses small, oppositely charged particles to
+
+30
+00:01:41.936 --> 00:01:45.463
+bridge the larger spheres and preserve their arrangement.
+
+31
+00:01:45.743 --> 00:01:48.772
+This prediction still needs to be tested in experiments.
+
+32
+00:01:50.152 --> 00:01:51.261
+Third question.
+
+33
+00:01:51.541 --> 00:01:54.101
+Can two kinds of swimmers align better together?
+
+34
+00:01:55.081 --> 00:02:00.081
+[Pause and think — 5 seconds]
+
+35
+00:02:00.481 --> 00:02:01.335
+Sometimes.
+
+36
+00:02:01.615 --> 00:02:05.720
+A computer simulation combined two kinds of microscopic swimmers,
+
+37
+00:02:05.720 --> 00:02:09.636
+called pushers and pullers, which create opposite fluid flows.
+
+38
+00:02:09.916 --> 00:02:13.467
+At a moderate strength of these flows, some mixtures pointed in
+
+39
+00:02:13.467 --> 00:02:16.849
+the same direction more strongly than either kind did alone.
+
+40
+00:02:17.129 --> 00:02:20.288
+The range of mixtures with this improvement became narrower
+
+41
+00:02:20.288 --> 00:02:22.591
+when the swimmers were packed more closely.
+
+42
+00:02:23.971 --> 00:02:25.059
+Last question.
+
+43
+00:02:25.339 --> 00:02:27.600
+What do these three examples have in common?
+
+44
+00:02:28.580 --> 00:02:33.580
+[Pause and think — 5 seconds]
+
+45
+00:02:33.980 --> 00:02:37.113
+In each case, a group's overall pattern depends on
+
+46
+00:02:37.113 --> 00:02:39.932
+the sizes, spacing, and mixture of its parts.
+
+47
+00:02:40.212 --> 00:02:44.628
+Preparing polymer clusters in solution changes how a thin film packs.
+
+48
+00:02:44.908 --> 00:02:48.716
+Spacing among disordered spheres can change their color, and mixing
+
+49
+00:02:48.716 --> 00:02:52.012
+two kinds of swimmers can strengthen collective alignment.
+
+50
+00:02:52.292 --> 00:02:55.641
+Useful organization does not require perfect order.
+
+51
+00:02:57.021 --> 00:02:59.821
+For a classroom activity, draw about thirty large
+
+52
+00:02:59.821 --> 00:03:01.992
+dots on each of three sheets of paper.
+
+53
+00:03:02.272 --> 00:03:05.274
+Make one regular grid, one evenly spread pattern,
+
+54
+00:03:05.274 --> 00:03:07.541
+and one pattern with clumps and gaps.
+
+55
+00:03:07.821 --> 00:03:12.621
+Divide each sheet into equal boxes, count the dots, and compare the patterns.
+
+56
+00:03:12.901 --> 00:03:18.085
+Remember, the polymer film study is a lab-scale experiment, the other two studies
+
+57
+00:03:18.085 --> 00:03:22.565
+are computer simulations, and real-world applications are still early.

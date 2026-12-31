@@ -1,0 +1,95 @@
+date: 2026-12-31
+title: Polymer films, colorful spheres, and mixed swimmers
+beats:
+  - slide: title
+    heading: Does a useful pattern need to be perfect?
+    sub: A quick lesson from the December 31 self-assembly digest
+    say: Welcome to today's Self-Assembly Lab quick lesson. We'll look at tiny
+      polymer clusters that form thin films, disordered spheres that could
+      produce vivid color, and mixtures of microscopic swimmers. I'll ask four
+      questions. After each one, pause and think before I explain.
+  - slide: question
+    q: Can the same polymer make films with different degrees of order?
+    say: First question. Can the same polymer make films with different degrees of
+      order?
+    pause: 5
+  - slide: answer
+    heading: The solution sets the order of the film
+    bullets:
+      - One polymer forms tiny clusters called micelles
+      - Dissolving temperature changes cluster size
+      - Concentration changes how many clusters cover the surface
+    say: Yes. In laboratory experiments, researchers used a single polymer that
+      gathers into tiny clusters called micelles. The temperature at which they
+      dissolved the polymer changed the size of those clusters, and the
+      concentration changed how many clusters ended up on the surface. The
+      resulting single-layer films ranged from irregular packing to patterns
+      with order extending across several neighbors.
+  - slide: question
+    q: Must spheres be packed tightly to make vivid color?
+    say: Second question. Must spheres be packed tightly to make vivid color?
+    pause: 5
+  - slide: diagram
+    heading: Different arrangements of disordered spheres
+    image: images/latest/2026-12-31-photonic-glasses.png
+    caption: Ullrich Steiner, arXiv:2612.48227, CC BY 4.0
+    say: These pictures show four simulated arrangements of spheres. Disordered
+      groups of spheres can get their color from the way their structure
+      interacts with light. The upper left block is a loosely packed
+      arrangement, and the upper right block is an arrangement held in place by
+      small partner particles.
+  - slide: answer
+    heading: Loose packing could give vivid color
+    bullets:
+      - Disordered spheres can produce color from structure
+      - Simulations predicted the most vivid blue at about 30 percent
+      - This prediction still needs experimental verification
+    say: Not always. In computer simulations, blue color was most vivid when the
+      spheres occupied about thirty percent of the volume. Disordered spheres
+      can produce color that stays the same from different viewing angles. The
+      proposed design uses small, oppositely charged particles to bridge the
+      larger spheres and preserve their arrangement. This prediction still needs
+      to be tested in experiments.
+  - slide: question
+    q: Can two kinds of swimmers align better together?
+    say: Third question. Can two kinds of swimmers align better together?
+    pause: 5
+  - slide: answer
+    heading: Some mixtures align more strongly
+    bullets:
+      - Pushers and pullers create opposite fluid flows
+      - The surrounding fluid connects the swimmers
+      - Some simulated mixtures aligned better than either pure group
+    say: Sometimes. A computer simulation combined two kinds of microscopic
+      swimmers, called pushers and pullers, which create opposite fluid flows.
+      At a moderate strength of these flows, some mixtures pointed in the same
+      direction more strongly than either kind did alone. The range of mixtures
+      with this improvement became narrower when the swimmers were packed more
+      closely.
+  - slide: question
+    q: What do these three examples have in common?
+    say: Last question. What do these three examples have in common?
+    pause: 5
+  - slide: answer
+    heading: Useful organization without perfect order
+    bullets:
+      - Size and spacing affect how small parts pack
+      - Spacing can change the color of disordered spheres
+      - The mixture of swimmers can change collective alignment
+    say: In each case, a group's overall pattern depends on the sizes, spacing, and
+      mixture of its parts. Preparing polymer clusters in solution changes how a
+      thin film packs. Spacing among disordered spheres can change their color,
+      and mixing two kinds of swimmers can strengthen collective alignment.
+      Useful organization does not require perfect order.
+  - slide: recap
+    heading: Try it by drawing dots
+    bullets:
+      - Draw regular, evenly spread, and clumped patterns
+      - Count the dots in equal boxes and compare
+      - One lab experiment and two computer simulations
+    say: For a classroom activity, draw about thirty large dots on each of three
+      sheets of paper. Make one regular grid, one evenly spread pattern, and one
+      pattern with clumps and gaps. Divide each sheet into equal boxes, count
+      the dots, and compare the patterns. Remember, the polymer film study is a
+      lab-scale experiment, the other two studies are computer simulations, and
+      real-world applications are still early.

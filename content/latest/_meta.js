@@ -1,5 +1,6 @@
 export default {
   index: 'About digests',
+  '2026-12-31': '2026-12-31 digest',
   '2026-12-30': '2026-12-30 digest',
   '2026-12-29': '2026-12-29 digest',
   '2026-12-01': '2026-12-01 digest',
