@@ -1,0 +1,128 @@
+# Digest — 2027-01-01
+
+*Curated America/New_York (ET). Verified via the arXiv daily listing pages, arXiv abstract pages and HTML papers; Crossref, OpenAlex, Europe PMC, journal feeds and media coverage were also checked. All source links below returned the corresponding paper.*  
+*Focus: new items announced on 2027-01-01, since the 2026-12-31 digest. Items covered earlier are not repeated. Although today is a holiday, arXiv announced new papers; the three finds are preprints submitted on 2026-12-30 or 2026-12-31 and newly announced today. Summaries are based on abstracts, selected paper text and figure captions.*
+
+<Callout type="warning">
+Frame these as **frontier progress**, not finished technology. These finds are mostly lab-scale experiments, theory, or simulations, and real-world applications are still early.
+</Callout>
+
+## Watch: today's quick lesson (3:31)
+
+<video controls preload="metadata" playsInline poster="/self-assembly-lab/videos/2027-01-01-poster.png" style={{width: "100%", borderRadius: 8, background: "#0d1117"}}>
+  <source src="https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2027-01-01.mp4" type="video/mp4" />
+  <track kind="captions" src="/self-assembly-lab/videos/2027-01-01.vtt" srcLang="en" label="English" default />
+</video>
+
+Captions are on by default (CC button to toggle). If the video won't play inline, [download the MP4](https://github.com/caretak3r/self-assembly-lab/releases/download/daily-videos-v1/daily-2027-01-01.mp4) (2.6 MB).
+
+## At a glance
+
+```mermaid
+flowchart LR
+  A[Surroundings and surfaces guide assembly] --> B[DNA origami triangles]
+  B --> B2[A porous gel slows joining and separating]
+  A --> C[Self-moving particles]
+  C --> C2[A fixed obstacle starts a dense group]
+  A --> D[Nanoparticles in drying droplets]
+  D --> D2[Surface patches change deposits inside a ring]
+```
+
+*Diagram: original illustration of this digest's key ideas (not from the papers).*
+
+## Highlights
+
+### 1. Equilibrium and Kinetics of DNA Origami Self-Association Measured by Gel Electrophoresis
+- **Authors:** Rupam Saha, Wei-Shao Wei, Hope Zhou, Michael M. Norton, Seth Fraden
+- **Date / venue:** arXiv preprint, submitted 2026-12-30, announced 2027-01-01 (cond-mat.soft, cross-listed in physics.bio-ph), CC BY 4.0
+- **Link:** https://arxiv.org/abs/2612.49384
+- **In one sentence:** In laboratory experiments, tiny triangular building blocks made of folded DNA joined into pairs and separated much more slowly inside a porous gel than in a liquid outside it.
+- **Tidbits:**
+  - The triangular building blocks had edges of about 50 nanometers. On one side, six short DNA strands could bind to matching strands on another triangle, allowing the two to join and later separate.
+  - The researchers used an electric field to move single triangles and joined pairs through a gel, and compared these measurements with light scattering in the same buffer outside the gel, between 26 and 32 degrees Celsius.
+  - The energy associated with binding at equilibrium agreed closely in the two environments, but both the rate of joining and the rate of separating were reduced by more than a factor of ten inside the gel. In both environments, warmer temperatures made pairs separate faster, while the rate of joining changed comparatively little.
+- **Why a beginner should care:** Two environments can lead to a similar balance between single parts and joined pairs, even when the parts reach that balance at very different speeds.
+- **Caveat:** A laboratory study of one DNA origami design that forms pairs only. The gel measurement relies on a mathematical model and an assumption about the early distribution of single triangles and pairs; other designs may behave differently.
+
+<PubImg
+  src="/images/latest/2027-01-01-dna-origami.png"
+  alt="Three schematic views of a triangular DNA origami building block with colored binding strands and fluorescent labels."
+  caption="Figure 2 from the paper: schematic views of a triangular DNA origami building block, showing the short binding strands on one edge and the fluorescent labels used to detect it."
+  credit="Saha and colleagues, arXiv:2612.49384, CC BY 4.0; downloaded unchanged"
+  width={2126}
+  height={709}
+/>
+
+### 2. Phase Separation of Active Particle Systems in the Presence of Static and Dynamic Obstacles
+- **Authors:** Mohit Anand Madhesia, Shambhavi Dikshit, Divya Kushwaha, Shradha Mishra
+- **Date / venue:** arXiv preprint, submitted 2026-12-31, announced 2027-01-01 (cond-mat.soft, cross-listed in cond-mat.dis-nn and cond-mat.stat-mech), CC0 1.0
+- **Link:** https://arxiv.org/abs/2612.50138
+- **In one sentence:** In computer simulations, a single fixed obstacle helped self-moving particles gather into a dense region, while a fast-moving obstacle suppressed this gathering.
+- **Tidbits:**
+  - Active particles supply their own motion. Even without attractive forces, collections of them can split into dense and sparse regions because particles slow down and accumulate where they are crowded.
+  - Particles arrived at the fixed obstacle and remained there until they turned away or slipped around it. With the obstacle, dense regions formed under some conditions where a system without an obstacle stayed evenly spread.
+  - In systems large enough to sustain a dense region, that region survived when the obstacle was removed. A passive or slowly moving obstacle also helped start a dense region, but more weakly, whereas an obstacle moving faster than the particles suppressed the separation.
+- **Why a beginner should care:** A single object in the environment can change the behavior of a whole group, and a group can retain the pattern after the object that started it is gone.
+- **Caveat:** Simulations of simplified self-moving particles in two dimensions with a single obstacle. The obstacle must be large enough, and the particles must be sufficiently active and numerous, for it to start a dense region.
+
+<PubImg
+  src="/images/latest/2027-01-01-active-obstacles.png"
+  alt="Ten simulated density maps in two rows, with bright dense regions growing around a white fixed obstacle in the bottom row."
+  caption="Figure 8 from the paper: simulated maps of particle density over time without an obstacle (top row) and with a fixed obstacle, shown in white (bottom row). Brighter colors indicate denser regions."
+  credit="Madhesia and colleagues, arXiv:2612.50138, CC0 1.0; downloaded unchanged"
+  width={4169}
+  height={1520}
+/>
+
+### 3. Distinct transport dynamics and ring-like deposition of chemically patterned nanoparticles in evaporating droplets
+- **Authors:** Kazuki Nakada, Yusei Kobayashi, Sota Doniwa, Masashi Yamakawa
+- **Date / venue:** arXiv preprint, submitted 2026-12-31, announced 2027-01-01 (cond-mat.soft), arXiv nonexclusive license
+- **Link:** https://arxiv.org/abs/2612.49559
+- **In one sentence:** Computer simulations of drying water droplets showed that rearranging tiny particles' surface patches changed how many particles were left inside a ring-shaped deposit.
+- **Tidbits:**
+  - The researchers compared four types of same-sized nanoparticles. Three had surface regions that were attracted to water, called hydrophilic, and regions that avoided water, called hydrophobic. These three contained the same proportions of each type of surface, arranged differently.
+  - All four types left ring-like deposits, with the greatest concentration of particles near the original edge of the droplet.
+  - Janus nanoparticles, which have two different sides, left 51 percent of their deposited particles inside the ring. Triblock nanoparticles, which have three surface regions, left 36 percent inside the ring when their two ends were hydrophilic. Most of this difference came from particles that first reached the underlying surface during the second half of evaporation.
+- **Why a beginner should care:** The overall ingredients of a surface do not tell the whole story. Where each ingredient is placed can change how particles move and where they end up.
+- **Caveat:** Molecular dynamics simulations using simplified model particles. The study does not experimentally test these designs in real droplets.
+
+<PubImg
+  src="/images/latest/2027-01-01-droplet-illustration.svg"
+  alt="Illustrated Janus and triblock particles with blue and orange surface patches, above deposits with a ring and particles inside it."
+  caption="Original illustration of Janus and triblock particle surfaces and the ring-like deposits they leave. This is a simplified schematic, not data from the paper."
+  credit="Original illustration by Self-Assembly Lab"
+  width={1000}
+  height={530}
+/>
+
+<PubImg
+  src="/images/latest/2027-01-01-deposition-chart.svg"
+  alt="Bar chart showing 51 percent of Janus nanoparticles and 36 percent of triblock nanoparticles with hydrophilic poles deposited inside the ring."
+  caption="Chart of the reported fraction of deposited nanoparticles inside the ring for two of the simulated particle types."
+  credit="Chart by Self-Assembly Lab using values from Nakada and colleagues, arXiv:2612.49559"
+  width={1000}
+  height={380}
+/>
+
+## Concept sketch
+
+<PubImg
+  src="/images/latest/2027-01-01-top-finds.svg"
+  alt="Three illustrated panels showing paired DNA triangles in a gel, particles gathered around an obstacle, and a ring-shaped droplet deposit."
+  caption="Original illustration of the top three finds: DNA triangles joining in a porous gel, moving particles gathering around an obstacle, and a drying droplet leaving a ring. This is a schematic, not data from the papers."
+  credit="Original illustration by Self-Assembly Lab"
+  width={1000}
+  height={385}
+/>
+
+---
+
+## Safe classroom / discussion follow-ons
+
+1. **Joining and separating matching paper triangles (inspired by item 1):** Make large paper triangles and label one edge of each with matching letters, such as A and A-star. First move them around an open table, joining matching edges on some turns and separating pairs on other turns. Then draw a grid with many blocking areas on a large sheet of paper, and allow each card to attempt fewer moves per turn. Count single triangles and pairs after each turn. Discuss the difference between how quickly pairs form and how many pairs remain. This is a simplified game and does not reproduce the laboratory measurements; do not attempt the paper's gel electrophoresis or DNA preparation.
+2. **Moving arrow cards around a paper obstacle (inspired by item 2):** Draw arrows on about fifteen large paper cards and place them on a grid drawn on a poster. Each turn, move every card one square in the direction of its arrow, or rotate it if the next square is occupied or blocked. Try several turns on an empty grid, then reset and repeat with a large cardboard obstacle fixed in the middle. Record where cards collect. For another comparison, move the obstacle card several squares each turn. Keep the setup flat on the table. This is a discussion model, not a quantitative reproduction of the simulation.
+3. **Coloring paper particles with different patches (inspired by item 3):** Draw about twelve large circles on paper. Color half of each circle in blue marker for the first set, and color the two ends blue and the middle orange for the second set. Place the cards inside a large ring drawn on a poster, using a few different placements: most along the ring, or more toward the center. Count the cards inside and on the ring each time. Discuss how two deposits could share the same ring and still differ inside it. The colored cards only represent surface patterns; they do not measure water attraction.
+
+## Key idea of the day
+
+Small parts gather in ways that depend on their surroundings and on the arrangement of their surfaces. A porous gel slows the joining and separation of DNA origami pairs, a fixed obstacle can start a dense group of moving particles, and the placement of patches on nanoparticles changes where a drying droplet leaves them. The first find is a lab-scale experiment, while the other two are computer simulations; all three are arXiv preprints. Real-world applications are still early.

@@ -1,0 +1,96 @@
+date: 2027-01-01
+title: DNA pairs, obstacles, and drying droplets
+beats:
+  - slide: title
+    heading: How surroundings shape what small parts build
+    sub: A quick lesson from the January 1 self-assembly digest
+    say: Welcome to today's Self-Assembly Lab quick lesson. We'll look at DNA
+      building blocks joining into pairs, moving particles gathering near an
+      obstacle, and nanoparticles left behind by drying droplets. I'll ask four
+      questions. After each one, pause and think before I explain.
+  - slide: question
+    q: Does a gel change how quickly DNA building blocks join and separate?
+    pause: 5
+    say: First question. Does a gel change how quickly DNA building blocks join and
+      separate?
+  - slide: answer
+    heading: Pairs form and separate more slowly in a gel
+    bullets:
+      - DNA origami triangles can join into pairs
+      - In the gel, joining and separating took longer
+      - The equilibrium binding energy stayed nearly the same
+    say: Yes. In laboratory experiments, researchers studied tiny triangular
+      building blocks made from folded DNA. Short strands on one side allowed
+      the triangles to join into pairs and later separate. Inside a porous gel,
+      both joining and separating were more than ten times slower than outside
+      it. Yet the binding energy at equilibrium closely agreed between the two
+      environments. Warmer conditions made the pairs separate faster.
+  - slide: question
+    q: Can a single obstacle help moving particles form a dense crowd?
+    pause: 5
+    say: Second question. Can a single obstacle help moving particles form a dense
+      crowd?
+  - slide: diagram
+    heading: An obstacle starts a dense region
+    image: images/latest/2027-01-01-active-obstacles.png
+    caption: Madhesia et al., arXiv:2612.50138, Figure 8, CC0 1.0
+    say: These maps come from computer simulations. Bright areas contain many
+      particles, and dark areas contain few. The top row shows simulations
+      without an obstacle. In the bottom row, the white circle is a fixed
+      obstacle, and dense regions grow around it.
+  - slide: answer
+    heading: A fixed obstacle can start a crowd
+    bullets:
+      - Moving particles can collect around a fixed obstacle
+      - The dense region can remain after the obstacle is removed
+      - A very fast obstacle can suppress crowd formation
+    say: Yes, in these simulations. Self-moving particles collected around a single
+      fixed obstacle, which helped a dense region form. When the obstacle was
+      removed from a large enough system, the dense region survived. A passive
+      or slowly moving obstacle also helped, but less strongly. An obstacle
+      moving faster than the particles suppressed this separation into dense and
+      sparse regions.
+  - slide: question
+    q: Do identical amounts of surface material always leave identical deposits?
+    pause: 5
+    say: Third question. Do identical amounts of surface material always leave
+      identical deposits?
+  - slide: answer
+    heading: The arrangement of patches matters
+    bullets:
+      - All four simulated particle types left ring-like deposits
+      - Janus particles left 51 percent inside the ring
+      - One triblock design left 36 percent inside the ring
+    say: Not necessarily. Researchers simulated drying water droplets containing
+      tiny particles with different surface patterns. Three of the particle
+      designs had the same amounts of water-attracting and less water-attracting
+      surface, arranged in different ways. All four designs left ring-like
+      deposits. Janus particles, with two different sides, left fifty-one
+      percent of their deposited particles inside the ring. A triblock design
+      with water-attracting ends left thirty-six percent inside.
+  - slide: question
+    q: What connects these three findings?
+    pause: 5
+    say: Last question. What connects these three findings?
+  - slide: answer
+    heading: Surroundings guide assembly
+    bullets:
+      - A porous gel changes the speed of joining and separating
+      - An obstacle changes where moving particles gather
+      - Particle surfaces change where droplets leave deposits
+    say: The way small parts gather depends on their surroundings and on the
+      arrangement of their surfaces. A porous gel changes how quickly DNA
+      building blocks join and separate. An obstacle changes where moving
+      particles gather. And the pattern on a particle's surface changes where a
+      drying droplet leaves it behind.
+  - slide: recap
+    heading: Try it with paper cards
+    bullets:
+      - Move paper arrow cards across an empty grid
+      - Compare with a grid containing a fixed obstacle
+      - One lab experiment and two computer simulations
+    say: For a classroom activity, draw arrows on large paper cards and move them
+      across a grid drawn on paper. First use an empty grid, then add a
+      cardboard obstacle. Compare where the cards collect. Remember that the DNA
+      study is a lab-scale experiment, the other two are computer simulations,
+      and all three are preprints. Real-world applications are still early.
